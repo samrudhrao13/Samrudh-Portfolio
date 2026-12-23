@@ -2,65 +2,76 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8" />
+  <meta name="theme-color" content="#FBFAF7" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <link rel="icon" href="assets/wrv-mark.png" />
-  <title>WRV Energy | Case Study - Samrudh G Rao</title>
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+  <title>WRV Energy Portal | Samrudh G Rao</title>
   <meta name="description" content="WRV Energy: multi-asset IoT monitoring platform and company website. Case study by Samrudh G Rao." />
+  <link rel="canonical" href="https://samrudhrao13.github.io/Samrudh-Portfolio/wrv-energy.html" />
+  <meta property="og:type" content="article" />
+  <meta property="og:title" content="WRV Energy Portal | Samrudh G Rao" />
+  <meta property="og:description" content="WRV Energy: multi-asset IoT monitoring platform and company website. Case study by Samrudh G Rao." />
+  <meta property="og:url" content="https://samrudhrao13.github.io/Samrudh-Portfolio/wrv-energy.html" />
+  <meta property="og:image" content="https://samrudhrao13.github.io/Samrudh-Portfolio/assets/og-image.png" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="style.css" />
   <link rel="stylesheet" href="case-study.css" />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
 </head>
 <body>
+  <a class="skip-link" href="#content">Skip to content</a>
 
-  <nav class="navbar scrolled">
-    <a href="index.html" class="nav-logo">SGR</a>
-    <ul class="nav-links">
-      <li><a href="index.html#home">Home</a></li>
-      <li><a href="index.html#experience">Experience</a></li>
-      <li><a href="index.html#projects">Projects</a></li>
-      <li><a href="index.html#contact">Contact</a></li>
-    </ul>
-    <div class="nav-social">
-      <a href="https://github.com/samrudhrao13" target="_blank" rel="noopener"><i class="fab fa-github"></i></a>
-      <a href="https://www.linkedin.com/in/samrudh-rao-589159257/" target="_blank" rel="noopener"><i class="fab fa-linkedin"></i></a>
+  <header class="site-header">
+    <div class="wrap bar">
+      <a href="index.html" class="brand">Samrudh G Rao</a>
+      <nav aria-label="Main">
+        <ul class="nav-links" id="nav-links">
+          <li><a href="index.html#about">About</a></li>
+          <li><a href="index.html#experience">Experience</a></li>
+          <li><a href="index.html#work">Work</a></li>
+          <li><a href="index.html#contact">Contact</a></li>
+        </ul>
+      </nav>
+      <a href="assets/Samrudh_G_Rao_Resume.pdf" class="btn btn-outline btn-small" target="_blank" rel="noopener">Resume</a>
+      <button class="menu-btn" id="hamburger" aria-controls="nav-links" aria-expanded="false">Menu</button>
     </div>
-    <button class="hamburger" id="hamburger" aria-label="Menu"><i class="fas fa-bars"></i></button>
-  </nav>
+  </header>
 
-  <header class="cs-hero">
-    <div class="cs-wrap cs-hero-inner">
-      <img src="assets/wrv-mark.png" alt="WRV Energy logo" class="cs-logo" />
-      <div>
-      <a href="index.html#projects" class="cs-back"><i class="fas fa-arrow-left"></i> Back to projects</a>
-      <div class="cs-eyebrow">Portfolio case study - Source | Monitor | Optimise</div>
-      <h1>WRV Energy: Multi-Asset IoT Monitoring Platform</h1>
-      <p>A platform that reads utility bills and equipment displays with OCR and an LLM, matches each scan to the right registered machine, and returns structured readings for human review. Includes the company's live website at wrvenergy.com.</p>
-      <div class="cs-chips">
-        <span>wrvenergy.com</span><span>FastAPI - Python</span><span>Next.js 14</span><span>Expo / React Native</span><span>Cloud Vision + Llama 3.3</span><span>Website live</span>
+  <header class="cs-hero" id="content">
+    <div class="cs-wrap">
+      <a href="index.html#work" class="cs-back">← All work</a>
+      <div class="cs-title">
+        <img src="assets/wrv-mark.png" alt="WRV Energy logo" class="cs-logo" />
+        <div><span class="eyebrow">Case study</span><h1>WRV Energy Portal</h1></div>
       </div>
-      </div>
+      <p class="cs-summary">Reads utility bills and equipment displays with OCR and an LLM, matches each scan to the right machine, and has a person check every value before it is saved. Built with the company's website and SEO in one month.</p>
+      <dl class="cs-meta">
+        <div><dt>Role</dt><dd>Developer, hosting and marketing</dd></div>
+        <div><dt>Status</dt><dd>Website live</dd></div>
+        <div><dt>Timeline</dt><dd>One month</dd></div>
+        <div><dt>Live</dt><dd><a href="https://wrvenergy.com" target="_blank" rel="noopener">wrvenergy.com ↗</a></dd></div>
+      </dl>
     </div>
   </header>
 
   <section class="cs-sec">
     <div class="cs-wrap">
-      <h2><small>01</small>Overview</h2>
+      <h2>Overview</h2>
       <div class="cs-overview">
         <div>
-          <p>WRV Energy Systems Private Limited is an energy technology and supply chain partner based in Bengaluru, India. The platform lets organisations scan a document or equipment reading (an electricity bill, a UPS status panel, an HVAC display) and get structured data back automatically.</p>
-          <p class="muted"><b>The problem:</b> readings for meters, UPS units, HVAC and other equipment arrive as bills and display photos. The platform identifies which registered machine a scan belongs to from its printed serial, account or meter number, extracts fields with that machine's own template, and has a person review every value before it is saved.</p>
-          <a href="https://wrvenergy.com" target="_blank" rel="noopener" class="btn btn-primary cs-cta">Visit wrvenergy.com <i class="fas fa-arrow-up-right-from-square"></i></a>
+          <h3>The problem</h3>
+          <p>WRV Energy Systems is an energy technology and supply chain partner in Bengaluru. Readings for meters, UPS units, HVAC and other equipment arrive as bills and photos of displays, and someone has to type them in by hand.</p>
+          <h3>What I built</h3>
+          <p>The portal identifies which registered machine a scan belongs to from its printed serial, account or meter number, extracts the fields with that machine's own template, and has a person review every value before it is saved. I also built and hosted the company website and set up its SEO.</p>
         </div>
         <div>
-          <div class="cs-logo-tile"><img src="assets/wrv-logo-full.png" alt="WRV Energy full logo" /></div>
           <dl class="cs-facts">
-            <div><dt>Role</dt><dd>Developer, hosting &amp; marketing</dd></div>
-            <div><dt>Timeline</dt><dd>Built in 1 month</dd></div>
-            <div><dt>Status</dt><dd>Website live</dd></div>
             <div><dt>Asset classes</dt><dd>7</dd></div>
             <div><dt>Batch scan</dt><dd>Up to 10 files</dd></div>
-            <div><dt>Live at</dt><dd><a href="https://wrvenergy.com" target="_blank" rel="noopener">wrvenergy.com</a></dd></div>
+            <div><dt>OCR and AI</dt><dd>Google Cloud Vision, Llama 3.3</dd></div>
+            <div><dt>Website</dt><dd>Next.js on Firebase Hosting</dd></div>
           </dl>
           <p class="cs-note">Only the website is public today. The login, portal, admin console and mobile app are built but not yet hosted publicly.</p>
         </div>
@@ -70,7 +81,7 @@
 
   <section class="cs-sec">
     <div class="cs-wrap">
-      <h2><small>02</small>Technical stack</h2>
+      <h2>Technical stack</h2>
       <div class="cs-grid c3">
         <div class="cs-card">
           <h3 class="stack-h">Backend</h3>
@@ -102,74 +113,233 @@
 
   <section class="cs-sec">
     <div class="cs-wrap">
-      <h2><small>03</small>API integrations</h2>
+      <h2>API integrations</h2>
       <div class="cs-int">
-        <div><span class="ic ic-wide">VISION</span><div><h3>Google Cloud Vision</h3><p>Reads text from scanned documents (document text detection).</p></div></div>
-        <div><span class="ic ic-wide">GROQ</span><div><h3>Groq (Llama 3.3 70B)</h3><p>Turns the OCR text into structured fields using each machine's template.</p></div></div>
-        <div><span class="ic ic-wide">FORMSPREE</span><div><h3>Formspree</h3><p>Delivers contact-form messages, with front-end checks for a valid email and phone number before sending.</p></div></div>
-        <div><span class="ic ic-wide">SHEETS</span><div><h3>Google Sheets</h3><p>Powers the careers listings: roles are read live in the browser, so opening or closing one needs no code change.</p></div></div>
-        <div><span class="ic ic-wide">MAPS</span><div><h3>Google Maps</h3><p>Location card embedded on the contact section.</p></div></div>
+        <div><span class="int-logo"><img src="assets/logos/googlecloud.svg" alt="" width="28" height="28" /></span><div><h3>Google Cloud Vision</h3><p>Reads text from scanned documents (document text detection).</p></div></div>
+        <div><span class="int-logo"><img src="assets/logos/groq.svg" alt="" width="28" height="28" /></span><div><h3>Groq (Llama 3.3 70B)</h3><p>Turns the OCR text into structured fields using each machine's template.</p></div></div>
+        <div><span class="int-logo"><img src="assets/logos/formspree.svg" alt="" width="28" height="28" /></span><div><h3>Formspree</h3><p>Delivers contact-form messages, with front-end checks for a valid email and phone number before sending.</p></div></div>
+        <div><span class="int-logo"><img src="assets/logos/googlesheets.svg" alt="" width="28" height="28" /></span><div><h3>Google Sheets</h3><p>Powers the careers listings: roles are read live in the browser, so opening or closing one needs no code change.</p></div></div>
+        <div><span class="int-logo"><img src="assets/logos/googlemaps.svg" alt="" width="28" height="28" /></span><div><h3>Google Maps</h3><p>Location card embedded on the contact section.</p></div></div>
       </div>
     </div>
   </section>
 
   <section class="cs-sec">
     <div class="cs-wrap">
-      <h2><small>04</small>Platform features</h2>
+      <h2>Platform features</h2>
       <div class="cs-grid c3">
-        <div class="cs-card"><div class="cs-kicker">Scanning</div><h3>Document &amp; reading scans</h3><p>Single scan or a batch of up to 10 files (PDF and images). PDFs are rendered at about 300 DPI, read with OCR, then parsed into fields.</p></div>
-        <div class="cs-card"><div class="cs-kicker">Matching</div><h3>Automatic machine matching</h3><p>Compares printed serial, account or meter numbers with registered machines. If a scan matches none or several, the user chooses.</p></div>
-        <div class="cs-card"><div class="cs-kicker">Templates</div><h3>Per-machine templates</h3><p>Reusable field schemas per machine model, with a chosen identifier field and optional extraction guidance.</p></div>
-        <div class="cs-card"><div class="cs-kicker">Review</div><h3>Human review before saving</h3><p>Every extracted value is editable and confidence-flagged. Missing fields come back empty and flagged, never made up.</p></div>
-        <div class="cs-card"><div class="cs-kicker">Access</div><h3>Multi-tenant roles</h3><p>Admin, client admin and technician roles. Each organisation's data is separate, and technicians only see machines they are granted. New logins go through an admin approval request.</p></div>
-        <div class="cs-card"><div class="cs-kicker">Assets</div><h3>Seven asset classes</h3><p>Energy Meters, HVAC Systems, UPS, Data Centre, Solar Inverters, DG Sets, and Pumps &amp; Motors.</p></div>
-        <div class="cs-card"><div class="cs-kicker">Analytics</div><h3>Readings &amp; analytics</h3><p>Reading history, per-machine trend charts, dashboards and CSV export.</p></div>
-        <div class="cs-card"><div class="cs-kicker">Reliability</div><h3>Built to fail gracefully</h3><p>Retries with backoff on temporary OCR and AI failures, upload limits, batch concurrency control and CORS configuration.</p></div>
-        <div class="cs-card"><div class="cs-kicker">Clients</div><h3>Web, admin and mobile</h3><p>A web portal and admin console, plus an Expo mobile app for quick scanning in the field.</p></div>
+        <div class="cs-card"><span class="feat-ic"><svg
+ 
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+><path d="M3 7V5a2 2 0 0 1 2-2h2" /><path d="M17 3h2a2 2 0 0 1 2 2v2" /><path d="M21 17v2a2 2 0 0 1-2 2h-2" /><path d="M7 21H5a2 2 0 0 1-2-2v-2" /><path d="M7 12h10" /></svg></span><div class="cs-kicker">Scanning</div><h3>Document &amp; reading scans</h3><p>Single scan or a batch of up to 10 files (PDF and images). PDFs are rendered at about 300 DPI, read with OCR, then parsed into fields.</p></div>
+        <div class="cs-card"><span class="feat-ic"><svg
+ 
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71" /><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71" /></svg></span><div class="cs-kicker">Matching</div><h3>Automatic machine matching</h3><p>Compares printed serial, account or meter numbers with registered machines. If a scan matches none or several, the user chooses.</p></div>
+        <div class="cs-card"><span class="feat-ic"><svg
+ 
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+><rect width="18" height="7" x="3" y="3" rx="1" /><rect width="9" height="7" x="3" y="14" rx="1" /><rect width="5" height="7" x="16" y="14" rx="1" /></svg></span><div class="cs-kicker">Templates</div><h3>Per-machine templates</h3><p>Reusable field schemas per machine model, with a chosen identifier field and optional extraction guidance.</p></div>
+        <div class="cs-card"><span class="feat-ic"><svg
+ 
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2" /><circle cx="9" cy="7" r="4" /><polyline points="16 11 18 13 22 9" /></svg></span><div class="cs-kicker">Review</div><h3>Human review before saving</h3><p>Every extracted value is editable and confidence-flagged. Missing fields come back empty and flagged, never made up.</p></div>
+        <div class="cs-card"><span class="feat-ic"><svg
+ 
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2" /><circle cx="9" cy="7" r="4" /><path d="M22 21v-2a4 4 0 0 0-3-3.87" /><path d="M16 3.13a4 4 0 0 1 0 7.75" /></svg></span><div class="cs-kicker">Access</div><h3>Multi-tenant roles</h3><p>Admin, client admin and technician roles. Each organisation's data is separate, and technicians only see machines they are granted. New logins go through an admin approval request.</p></div>
+        <div class="cs-card"><span class="feat-ic"><svg
+ 
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+><path d="m12.83 2.18a2 2 0 0 0-1.66 0L2.6 6.08a1 1 0 0 0 0 1.83l8.58 3.91a2 2 0 0 0 1.66 0l8.58-3.9a1 1 0 0 0 0-1.83Z" /><path d="m22 17.65-9.17 4.16a2 2 0 0 1-1.66 0L2 17.65" /><path d="m22 12.65-9.17 4.16a2 2 0 0 1-1.66 0L2 12.65" /></svg></span><div class="cs-kicker">Assets</div><h3>Seven asset classes</h3><p>Energy Meters, HVAC Systems, UPS, Data Centre, Solar Inverters, DG Sets, and Pumps &amp; Motors.</p></div>
+        <div class="cs-card"><span class="feat-ic"><svg
+ 
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+><path d="M3 3v16a2 2 0 0 0 2 2h16" /><path d="m19 9-5 5-4-4-3 3" /></svg></span><div class="cs-kicker">Analytics</div><h3>Readings &amp; analytics</h3><p>Reading history, per-machine trend charts, dashboards and CSV export.</p></div>
+        <div class="cs-card"><span class="feat-ic"><svg
+ 
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+><path d="M3 12a9 9 0 0 1 9-9 9.75 9.75 0 0 1 6.74 2.74L21 8" /><path d="M21 3v5h-5" /><path d="M21 12a9 9 0 0 1-9 9 9.75 9.75 0 0 1-6.74-2.74L3 16" /><path d="M8 16H3v5" /></svg></span><div class="cs-kicker">Reliability</div><h3>Built to fail gracefully</h3><p>Retries with backoff on temporary OCR and AI failures, upload limits, batch concurrency control and CORS configuration.</p></div>
+        <div class="cs-card"><span class="feat-ic"><svg
+ 
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+><path d="M18 8V6a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2v7a2 2 0 0 0 2 2h8" /><path d="M10 19v-3.96 3.15" /><path d="M7 19h5" /><rect width="6" height="10" x="16" y="12" rx="2" /></svg></span><div class="cs-kicker">Clients</div><h3>Web, admin and mobile</h3><p>A web portal and admin console, plus an Expo mobile app for quick scanning in the field.</p></div>
       </div>
     </div>
   </section>
 
   <section class="cs-sec">
     <div class="cs-wrap">
-      <h2><small>05</small>Public website (live)</h2>
+      <h2>Public website (live)</h2>
       <div class="cs-grid c3">
-        <div class="cs-card"><div class="cs-kicker">Website</div><h3>Marketing site</h3><p>Hero, approach, how it works, about, asset classes, role-based access, contact form and a map card.</p></div>
-        <div class="cs-card"><div class="cs-kicker">Careers</div><h3>Sheet-driven careers page</h3><p>Reads live job openings from a public Google Sheet, with no code changes needed to add or close a role.</p></div>
-        <div class="cs-card"><div class="cs-kicker">SEO &amp; pages</div><h3>Search-ready</h3><p>Terms, Privacy, a 404 page, robots.txt and a sitemap. Each page has a canonical URL and the site is registered in Google Search Console.</p></div>
-        <div class="cs-card"><div class="cs-kicker">Design</div><h3>Responsive and accessible motion</h3><p>Colour-coded sections, a header that highlights the current section on scroll, and animations that respect reduced-motion settings.</p></div>
-        <div class="cs-card"><div class="cs-kicker">Deploy</div><h3>Static export on Firebase</h3><p>A build script produces the website-only site, with the app routes switched off by one setting. Includes domain DNS, HTTPS and apex-to-www handling, with Google Workspace email kept intact.</p></div>
+        <div class="cs-card"><span class="feat-ic"><svg
+ 
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+><circle cx="12" cy="12" r="10" /><path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20" /><path d="M2 12h20" /></svg></span><div class="cs-kicker">Website</div><h3>Marketing site</h3><p>Hero, approach, how it works, about, asset classes, role-based access, contact form and a map card.</p></div>
+        <div class="cs-card"><span class="feat-ic"><svg
+ 
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+><rect width="18" height="18" x="3" y="3" rx="2" ry="2" /><line x1="3" x2="21" y1="9" y2="9" /><line x1="3" x2="21" y1="15" y2="15" /><line x1="9" x2="9" y1="9" y2="21" /><line x1="15" x2="15" y1="9" y2="21" /></svg></span><div class="cs-kicker">Careers</div><h3>Sheet-driven careers page</h3><p>Reads live job openings from a public Google Sheet, with no code changes needed to add or close a role.</p></div>
+        <div class="cs-card"><span class="feat-ic"><svg
+ 
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+><circle cx="11" cy="11" r="8" /><path d="m21 21-4.3-4.3" /></svg></span><div class="cs-kicker">SEO &amp; pages</div><h3>Search-ready</h3><p>Terms, Privacy, a 404 page, robots.txt and a sitemap. Each page has a canonical URL and the site is registered in Google Search Console.</p></div>
+        <div class="cs-card"><span class="feat-ic"><svg
+ 
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+><circle cx="16" cy="4" r="1" /><path d="m18 19 1-7-6 1" /><path d="m5 8 3-3 5.5 3-2.36 3.5" /><path d="M4.24 14.5a5 5 0 0 0 6.88 6" /><path d="M13.76 17.5a5 5 0 0 0-6.88-6" /></svg></span><div class="cs-kicker">Design</div><h3>Responsive and accessible motion</h3><p>Colour-coded sections, a header that highlights the current section on scroll, and animations that respect reduced-motion settings.</p></div>
+        <div class="cs-card"><span class="feat-ic"><svg
+ 
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+><path d="M4.5 16.5c-1.5 1.26-2 5-2 5s3.74-.5 5-2c.71-.84.7-2.13-.09-2.91a2.18 2.18 0 0 0-2.91-.09z" /><path d="m12 15-3-3a22 22 0 0 1 2-3.95A12.88 12.88 0 0 1 22 2c0 2.72-.78 7.5-6 11a22.35 22.35 0 0 1-4 2z" /><path d="M9 12H4s.55-3.03 2-4c1.62-1.08 5 0 5 0" /><path d="M12 15v5s3.03-.55 4-2c1.08-1.62 0-5 0-5" /></svg></span><div class="cs-kicker">Deploy</div><h3>Static export on Firebase</h3><p>A build script produces the website-only site, with the app routes switched off by one setting. Includes domain DNS, HTTPS and apex-to-www handling, with Google Workspace email kept intact.</p></div>
       </div>
     </div>
   </section>
 
-  <section class="cs-sec" id="shots" hidden>
+  <section class="cs-next-sec">
     <div class="cs-wrap">
-      <h2><small>06</small>Screenshots</h2>
-      <div class="cs-shots-grid">
-        <figure><img src="assets/screens/wrv-energy-1.png" alt="wrv-energy screenshot 1" /></figure>
-        <figure><img src="assets/screens/wrv-energy-2.png" alt="wrv-energy screenshot 2" /></figure>
-        <figure><img src="assets/screens/wrv-energy-3.png" alt="wrv-energy screenshot 3" /></figure>
-        <figure><img src="assets/screens/wrv-energy-4.png" alt="wrv-energy screenshot 4" /></figure>
+      <a href="sustain-ledger.html" class="cs-next"><span class="eyebrow">Next project</span><span class="cs-next-title">Sustain Ledger Partners →</span></a>
+    </div>
+  </section>
+
+  <section class="cs-end">
+    <div class="cs-wrap">
+      <p>Want to talk about this project?</p>
+      <div class="hero-actions" style="margin-top:0">
+        <a href="index.html#work" class="btn btn-outline">All work</a>
+        <a href="mailto:samrudhgrao@gmail.com" class="btn btn-primary">Email me</a>
       </div>
     </div>
   </section>
 
-  <footer class="cs-sec" style="border:0;text-align:center;color:var(--text-muted);font-size:0.85rem">
-    <a href="index.html#projects" class="btn btn-primary">&larr; Back to portfolio</a>
+  <footer class="site-footer">
+    <div class="wrap">
+      <span>© 2026 Samrudh G Rao · Updated December 2026</span>
+      <nav aria-label="Footer">
+        <a href="mailto:samrudhgrao@gmail.com">Email</a>
+        <a href="https://www.linkedin.com/in/samrudh-rao-589159257/" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="https://github.com/samrudhrao13" target="_blank" rel="noopener">GitHub</a>
+        <a href="assets/Samrudh_G_Rao_Resume.pdf" target="_blank" rel="noopener">Resume</a>
+      </nav>
+    </div>
   </footer>
 
   <script>
     (function () {
       var hb = document.getElementById('hamburger'), nl = document.querySelector('.nav-links');
-      if (hb && nl) hb.addEventListener('click', function () { nl.classList.toggle('open'); });
-      var sec = document.getElementById('shots');
-      if (!sec) return;
-      sec.querySelectorAll('figure').forEach(function (fig) {
-        var img = fig.querySelector('img');
-        img.addEventListener('load', function () { sec.hidden = false; });
-        img.addEventListener('error', function () { fig.remove(); });
-      });
+      if (hb && nl) hb.addEventListener('click', function () { hb.setAttribute('aria-expanded', String(nl.classList.toggle('open'))); });
     })();
   </script>
 </body>
