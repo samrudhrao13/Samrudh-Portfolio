@@ -2,72 +2,85 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8" />
+  <meta name="theme-color" content="#FBFAF7" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <link rel="icon" href="assets/sarn-logo.png" />
-  <title>SARN Technologies Platform | Case Study - Samrudh G Rao</title>
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+  <title>SARN Operations Platform | Samrudh G Rao</title>
   <meta name="description" content="SARN Technologies Platform: operations platform for an SDS compliance company. Case study by Samrudh G Rao." />
+  <link rel="canonical" href="https://samrudhrao13.github.io/Samrudh-Portfolio/sarn-platform.html" />
+  <meta property="og:type" content="article" />
+  <meta property="og:title" content="SARN Operations Platform | Samrudh G Rao" />
+  <meta property="og:description" content="SARN Technologies Platform: operations platform for an SDS compliance company. Case study by Samrudh G Rao." />
+  <meta property="og:url" content="https://samrudhrao13.github.io/Samrudh-Portfolio/sarn-platform.html" />
+  <meta property="og:image" content="https://samrudhrao13.github.io/Samrudh-Portfolio/assets/og-image.png" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="style.css" />
   <link rel="stylesheet" href="case-study.css" />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
 </head>
 <body>
+  <a class="skip-link" href="#content">Skip to content</a>
 
-  <nav class="navbar scrolled">
-    <a href="index.html" class="nav-logo">SGR</a>
-    <ul class="nav-links">
-      <li><a href="index.html#home">Home</a></li>
-      <li><a href="index.html#experience">Experience</a></li>
-      <li><a href="index.html#projects">Projects</a></li>
-      <li><a href="index.html#contact">Contact</a></li>
-    </ul>
-    <div class="nav-social">
-      <a href="https://github.com/samrudhrao13" target="_blank" rel="noopener"><i class="fab fa-github"></i></a>
-      <a href="https://www.linkedin.com/in/samrudh-rao-589159257/" target="_blank" rel="noopener"><i class="fab fa-linkedin"></i></a>
+  <header class="site-header">
+    <div class="wrap bar">
+      <a href="index.html" class="brand">Samrudh G Rao</a>
+      <nav aria-label="Main">
+        <ul class="nav-links" id="nav-links">
+          <li><a href="index.html#about">About</a></li>
+          <li><a href="index.html#experience">Experience</a></li>
+          <li><a href="index.html#work">Work</a></li>
+          <li><a href="index.html#contact">Contact</a></li>
+        </ul>
+      </nav>
+      <a href="assets/Samrudh_G_Rao_Resume.pdf" class="btn btn-outline btn-small" target="_blank" rel="noopener">Resume</a>
+      <button class="menu-btn" id="hamburger" aria-controls="nav-links" aria-expanded="false">Menu</button>
     </div>
-    <button class="hamburger" id="hamburger" aria-label="Menu"><i class="fas fa-bars"></i></button>
-  </nav>
+  </header>
 
-  <header class="cs-hero">
-    <div class="cs-wrap cs-hero-inner">
-      <img src="assets/sarn-logo.png" alt="SARN Technologies logo" class="cs-logo" />
-      <div>
-      <a href="index.html#projects" class="cs-back"><i class="fas fa-arrow-left"></i> Back to projects</a>
-      <div class="cs-eyebrow">Portfolio case study - Full-stack, solo build</div>
-      <h1>SARN Technologies Platform</h1>
-      <p>The operations platform running an entire SDS compliance company: three document-processing workflows and a full HR suite, with role-scoped dashboards, automated document archival and scheduled reporting. Designed, built and operated end to end.</p>
-      <div class="cs-chips">
-        <span>sarntech.in</span><span>Node.js - Express</span><span>React 18 - Vite</span><span>Firestore</span><span>Cloud Run</span><span>Live in production</span>
+  <header class="cs-hero" id="content">
+    <div class="cs-wrap">
+      <a href="index.html#work" class="cs-back">← All work</a>
+      <div class="cs-title">
+        <img src="assets/sarn-logo.png" alt="SARN Technologies logo" class="cs-logo" />
+        <div><span class="eyebrow">Case study</span><h1>SARN Operations Platform</h1></div>
       </div>
-      </div>
+      <p class="cs-summary">One system for SARN's operations, finance, HR, admin and business development. It holds 13,000+ records across three document workflows and runs HR for 40+ staff.</p>
+      <dl class="cs-meta">
+        <div><dt>Role</dt><dd>Started and built it</dd></div>
+        <div><dt>Status</dt><dd>In production</dd></div>
+        <div><dt>Users</dt><dd>40+ staff</dd></div>
+        <div><dt>Live</dt><dd><a href="https://sarntech.in" target="_blank" rel="noopener">sarntech.in ↗</a></dd></div>
+      </dl>
     </div>
   </header>
 
   <section class="cs-sec">
     <div class="cs-wrap">
-      <h2><small>01</small>Overview</h2>
+      <h2>Overview</h2>
       <div class="cs-overview">
         <div>
-          <p>The internal system sarntech.in runs on day to day: three document-processing workflows (SLA/SDS, Data Queue, Batch) and a full HR suite (attendance, leave, payroll, reimbursements), serving SuperAdmin, Admin and employee roles.</p>
-          <p class="muted">End to end: architecture, backend, frontend, infrastructure and ongoing production support.</p>
-          <a href="https://sarntech.in" target="_blank" rel="noopener" class="btn btn-primary cs-cta">Visit live site <i class="fas fa-arrow-up-right-from-square"></i></a>
+          <h3>The problem</h3>
+          <p>SARN's teams were working across separate spreadsheets and tools. I met the operations, finance, HR, admin and business development teams to learn how each one works, and started this platform to bring them into one system.</p>
+          <h3>What I built</h3>
+          <p>It runs three document workflows (SLA/SDS, Data Queue and Batch) with 13,000+ records, plus HR for 40+ staff: attendance, leave, payroll and reimbursements. An SDS scanner built on Groq Llama reads fields and hazard pictograms from safety data sheets, and caching cut database reads that had reached millions a day. I still look after the HR modules and fix the issues staff raise.</p>
         </div>
-        <dl class="cs-facts">
-          <div><dt>Role</dt><dd>Full-stack / solo engineer</dd></div>
-          <div><dt>Status</dt><dd>Live in production</dd></div>
-          <div><dt>Services</dt><dd>3 Cloud Run microservices</dd></div>
-          <div><dt>Core workflow</dt><dd>13k+ records</dd></div>
-          <div><dt>Users</dt><dd>40+ accounts, 3 roles</dd></div>
-          <div><dt>Backend</dt><dd>18k lines, one service</dd></div>
-          <div><dt>Live at</dt><dd><a href="https://sarntech.in" target="_blank" rel="noopener">sarntech.in</a></dd></div>
-        </dl>
+        <div>
+          <dl class="cs-facts">
+            <div><dt>Records</dt><dd>13,000+ across three workflows</dd></div>
+            <div><dt>Users</dt><dd>40+ staff, three roles</dd></div>
+            <div><dt>Services</dt><dd>3 on Google Cloud Run</dd></div>
+            <div><dt>AI</dt><dd>SDS scanner on Groq Llama</dd></div>
+          </dl>
+        </div>
       </div>
     </div>
   </section>
 
   <section class="cs-sec">
     <div class="cs-wrap">
-      <h2><small>02</small>Technical stack</h2>
+      <h2>Technical stack</h2>
       <div class="cs-grid c3">
         <div class="cs-card">
           <h3 class="stack-h">Frontend</h3>
@@ -99,33 +112,99 @@
 
   <section class="cs-sec">
     <div class="cs-wrap">
-      <h2><small>03</small>API &amp; service integrations</h2>
+      <h2>API &amp; service integrations</h2>
       <div class="cs-int">
-        <div><span class="ic ic-wide">DRIVE</span><div><h3>Document storage &amp; automated archival</h3><p>Multi-folder integration (per-business archive and backup folders, reimbursement bills, medical certificates) with a scheduled sweep job that archives completed sheets to Drive once every record clears billing, then purges the live Firestore copies.</p></div></div>
-        <div><span class="ic ic-wide">GROQ</span><div><h3>LLM-assisted document parsing</h3><p>Groq-backed extraction used in the SDS intake pipeline for pulling structured chemical/product data out of uploaded PDFs.</p></div></div>
-        <div><span class="ic ic-wide">FIRESTORE</span><div><h3>System of record</h3><p>All workflow, HR and billing data. TTL in-memory caching layers on every hot read path brought Firestore read volume down from a millions-per-day trajectory to a sustainable baseline.</p></div></div>
-        <div><span class="ic ic-wide">MICRO</span><div><h3>sarn-pdf-tools and sarn-scanner</h3><p>Two companion Cloud Run services the main backend calls over HTTP for PDF utility operations and document scanning, kept independently deployable from the core API.</p></div></div>
+        <div><span class="int-logo"><img src="assets/logos/googledrive.svg" alt="" width="28" height="28" /></span><div><h3>Document storage &amp; automated archival</h3><p>Multi-folder integration (per-business archive and backup folders, reimbursement bills, medical certificates) with a scheduled sweep job that archives completed sheets to Drive once every record clears billing, then purges the live Firestore copies.</p></div></div>
+        <div><span class="int-logo"><img src="assets/logos/groq.svg" alt="" width="28" height="28" /></span><div><h3>LLM-assisted document parsing</h3><p>Groq-backed extraction used in the SDS intake pipeline for pulling structured chemical/product data out of uploaded PDFs.</p></div></div>
+        <div><span class="int-logo"><img src="assets/logos/firebase.png" alt="" width="28" height="28" /></span><div><h3>System of record</h3><p>All workflow, HR and billing data. TTL in-memory caching layers on every hot read path brought Firestore read volume down from a millions-per-day trajectory to a sustainable baseline.</p></div></div>
+        <div><span class="int-logo"><img src="assets/logos/googlecloud.svg" alt="" width="28" height="28" /></span><div><h3>sarn-pdf-tools and sarn-scanner</h3><p>Two companion Cloud Run services the main backend calls over HTTP for PDF utility operations and document scanning, kept independently deployable from the core API.</p></div></div>
       </div>
     </div>
   </section>
 
   <section class="cs-sec">
     <div class="cs-wrap">
-      <h2><small>04</small>Key functionality shipped</h2>
+      <h2>Key functionality shipped</h2>
       <div class="cs-grid c3">
-        <div class="cs-card"><div class="cs-kicker">Workflow engine</div><h3>Multi-pipeline document processing</h3><p>Three parallel workflows - SLA/SDS (Search, Supersede, Transcription, Billing), Data Queue and Batch - each with stage-based assignment, rework/report loops and billing-readiness gating.</p></div>
-        <div class="cs-card"><div class="cs-kicker">HR - Attendance</div><h3>Geofenced check-in + leave engine</h3><p>Self-service geofence check-in, admin overrides, half-day and hours-based Out of Office handling, and a monthly-accrual leave balance engine with per-type (SL/CL) breakdown and balance-aware payroll splitting.</p></div>
-        <div class="cs-card"><div class="cs-kicker">HR - Payroll</div><h3>Auto-generated payslips</h3><p>Computed from attendance and leave data and rendered onto the company's real letterhead PDF via a pdfkit + pdf-lib overlay pipeline, with single and consolidated multi-month downloads.</p></div>
-        <div class="cs-card"><div class="cs-kicker">Reporting</div><h3>Role-scoped dashboards &amp; exports</h3><p>Separate Admin / Super Admin report views with cron-refreshed snapshot caching (10:00 and 17:00 IST), bulk repository-number lookup, and styled Excel/PDF exports.</p></div>
-        <div class="cs-card"><div class="cs-kicker">Finance</div><h3>Reimbursement &amp; approval routing</h3><p>Multi-item voucher submissions with auto-numbered, FY-scoped voucher IDs, approval-time locking, and manager-based request routing between employees, admins and Super Admin.</p></div>
-        <div class="cs-card"><div class="cs-kicker">Platform</div><h3>Role-based access control</h3><p>SuperAdmin / Admin / User role tiers enforced at the route level (200+ API endpoints), with per-feature permission flags layered on top.</p></div>
+        <div class="cs-card"><span class="feat-ic"><svg
+ 
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+><path d="M20 7h-3a2 2 0 0 1-2-2V2" /><path d="M9 18a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h7l4 4v10a2 2 0 0 1-2 2Z" /><path d="M3 7.6v12.8A1.6 1.6 0 0 0 4.6 22h9.8" /></svg></span><div class="cs-kicker">Workflow engine</div><h3>Multi-pipeline document processing</h3><p>Three parallel workflows - SLA/SDS (Search, Supersede, Transcription, Billing), Data Queue and Batch - each with stage-based assignment, rework/report loops and billing-readiness gating.</p></div>
+        <div class="cs-card"><span class="feat-ic"><svg
+ 
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+><path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0" /><circle cx="12" cy="10" r="3" /></svg></span><div class="cs-kicker">HR - Attendance</div><h3>Geofenced check-in + leave engine</h3><p>Self-service geofence check-in, admin overrides, half-day and hours-based Out of Office handling, and a monthly-accrual leave balance engine with per-type (SL/CL) breakdown and balance-aware payroll splitting.</p></div>
+        <div class="cs-card"><span class="feat-ic"><svg
+ 
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+><path d="M4 2v20l2-1 2 1 2-1 2 1 2-1 2 1 2-1 2 1V2l-2 1-2-1-2 1-2-1-2 1-2-1-2 1Z" /><path d="M16 8h-6a2 2 0 1 0 0 4h4a2 2 0 1 1 0 4H8" /><path d="M12 17.5v-11" /></svg></span><div class="cs-kicker">HR - Payroll</div><h3>Auto-generated payslips</h3><p>Computed from attendance and leave data and rendered onto the company's real letterhead PDF via a pdfkit + pdf-lib overlay pipeline, with single and consolidated multi-month downloads.</p></div>
+        <div class="cs-card"><span class="feat-ic"><svg
+ 
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+><rect width="7" height="9" x="3" y="3" rx="1" /><rect width="7" height="5" x="14" y="3" rx="1" /><rect width="7" height="9" x="14" y="12" rx="1" /><rect width="7" height="5" x="3" y="16" rx="1" /></svg></span><div class="cs-kicker">Reporting</div><h3>Role-scoped dashboards &amp; exports</h3><p>Separate Admin / Super Admin report views with cron-refreshed snapshot caching (10:00 and 17:00 IST), bulk repository-number lookup, and styled Excel/PDF exports.</p></div>
+        <div class="cs-card"><span class="feat-ic"><svg
+ 
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+><circle cx="6" cy="19" r="3" /><path d="M9 19h8.5a3.5 3.5 0 0 0 0-7h-11a3.5 3.5 0 0 1 0-7H15" /><circle cx="18" cy="5" r="3" /></svg></span><div class="cs-kicker">Finance</div><h3>Reimbursement &amp; approval routing</h3><p>Multi-item voucher submissions with auto-numbered, FY-scoped voucher IDs, approval-time locking, and manager-based request routing between employees, admins and Super Admin.</p></div>
+        <div class="cs-card"><span class="feat-ic"><svg
+ 
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+><path d="M2.586 17.414A2 2 0 0 0 2 18.828V21a1 1 0 0 0 1 1h3a1 1 0 0 0 1-1v-1a1 1 0 0 1 1-1h1a1 1 0 0 0 1-1v-1a1 1 0 0 1 1-1h.172a2 2 0 0 0 1.414-.586l.814-.814a6.5 6.5 0 1 0-4-4z" /><circle cx="16.5" cy="7.5" r=".5" fill="currentColor" /></svg></span><div class="cs-kicker">Platform</div><h3>Role-based access control</h3><p>SuperAdmin / Admin / User role tiers enforced at the route level (200+ API endpoints), with per-feature permission flags layered on top.</p></div>
       </div>
     </div>
   </section>
 
   <section class="cs-sec">
     <div class="cs-wrap">
-      <h2><small>05</small>Architecture</h2>
+      <h2>Architecture</h2>
       <pre class="cs-arch">React (Vite) ──► Firebase Hosting
         │
         ▼  HTTPS / JWT
@@ -140,7 +219,7 @@
 
   <section class="cs-sec" id="shots">
     <div class="cs-wrap">
-      <h2><small>06</small>Product screens</h2>
+      <h2>Product screens</h2>
       <p class="cs-shots-note">Screens from the live platform, shown with demo data. Click a screen to enlarge it.</p>
       <div class="slider" aria-roledescription="carousel" aria-label="Product screens">
         <div class="slides">
@@ -190,14 +269,38 @@
     </div>
   </section>
 
-  <footer class="cs-sec" style="border:0;text-align:center;color:var(--text-muted);font-size:0.85rem">
-    <a href="index.html#projects" class="btn btn-primary">&larr; Back to portfolio</a>
+  <section class="cs-next-sec">
+    <div class="cs-wrap">
+      <a href="wrv-energy.html" class="cs-next"><span class="eyebrow">Next project</span><span class="cs-next-title">WRV Energy Portal →</span></a>
+    </div>
+  </section>
+
+  <section class="cs-end">
+    <div class="cs-wrap">
+      <p>Want to talk about this project?</p>
+      <div class="hero-actions" style="margin-top:0">
+        <a href="index.html#work" class="btn btn-outline">All work</a>
+        <a href="mailto:samrudhgrao@gmail.com" class="btn btn-primary">Email me</a>
+      </div>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <span>© 2026 Samrudh G Rao · Updated December 2026</span>
+      <nav aria-label="Footer">
+        <a href="mailto:samrudhgrao@gmail.com">Email</a>
+        <a href="https://www.linkedin.com/in/samrudh-rao-589159257/" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="https://github.com/samrudhrao13" target="_blank" rel="noopener">GitHub</a>
+        <a href="assets/Samrudh_G_Rao_Resume.pdf" target="_blank" rel="noopener">Resume</a>
+      </nav>
+    </div>
   </footer>
 
   <script>
     (function () {
       var hb = document.getElementById('hamburger'), nl = document.querySelector('.nav-links');
-      if (hb && nl) hb.addEventListener('click', function () { nl.classList.toggle('open'); });
+      if (hb && nl) hb.addEventListener('click', function () { hb.setAttribute('aria-expanded', String(nl.classList.toggle('open'))); });
 
       var slider = document.querySelector('.slider');
       var slides = [].slice.call(document.querySelectorAll('.slide'));
