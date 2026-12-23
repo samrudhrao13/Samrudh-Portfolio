@@ -4,672 +4,368 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Samrudh G Rao | AI/ML Engineer</title>
-  <meta name="description" content="Samrudh G Rao is an AI/ML Engineer in Bengaluru building LLM-powered products end to end on Google Cloud. See live projects, experience and resume." />
-  <meta name="theme-color" content="#0a0a0f" />
+  <meta name="description" content="Samrudh G Rao, AI/ML Engineer at SARN Technologies, Bengaluru. Builds and runs production software for operations, compliance and finance teams: three products live." />
+  <meta name="theme-color" content="#FBFAF7" />
   <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
   <meta property="og:type" content="website" />
   <meta property="og:title" content="Samrudh G Rao | AI/ML Engineer" />
-  <meta property="og:description" content="LLM-powered products, built end to end on Google Cloud. Live projects, experience and resume." />
+  <meta property="og:description" content="AI/ML Engineer building and running production software for operations, compliance and finance teams." />
   <link rel="canonical" href="https://samrudhrao13.github.io/Samrudh-Portfolio/" />
   <meta property="og:url" content="https://samrudhrao13.github.io/Samrudh-Portfolio/" />
   <meta property="og:image" content="https://samrudhrao13.github.io/Samrudh-Portfolio/assets/og-image.png" />
   <meta name="twitter:card" content="summary_large_image" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="style.css" />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Samrudh G Rao",
+  "jobTitle": "AI/ML Engineer",
+  "url": "https://samrudhrao13.github.io/Samrudh-Portfolio/",
+  "image": "https://samrudhrao13.github.io/Samrudh-Portfolio/assets/profile.jpg",
+  "worksFor": {
+    "@type": "Organization",
+    "name": "SARN Technologies Pvt. Ltd.",
+    "url": "https://sarntech.in"
+  },
+  "alumniOf": {
+    "@type": "CollegeOrUniversity",
+    "name": "Jyothy Institute of Technology"
+  },
+  "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "Bengaluru",
+    "addressCountry": "IN"
+  },
+  "sameAs": [
+    "https://www.linkedin.com/in/samrudh-rao-589159257/",
+    "https://github.com/samrudhrao13"
+  ]
+}
+  </script>
 </head>
 <body>
+  <a class="skip-link" href="#top">Skip to content</a>
 
-  <!-- NAVBAR -->
-  <nav class="navbar" id="navbar">
-    <a href="#home" class="nav-logo">SGR</a>
-    <ul class="nav-links">
-      <li><a href="#home">Home</a></li>
-      <li><a href="#about">About</a></li>
-      <li><a href="#education">Education</a></li>
-      <li><a href="#skills">Skills</a></li>
-      <li><a href="#experience">Experience</a></li>
-      <li><a href="#projects">Projects</a></li>
-      <li><a href="#certifications">Certifications</a></li>
-      <li><a href="#contact">Contact</a></li>
-      <li><a href="assets/Samrudh_G_Rao_Resume.pdf" download class="nav-resume">Resume</a></li>
-    </ul>
-    <div class="nav-social">
-      <a href="https://github.com/samrudhrao13" target="_blank" rel="noopener"><i class="fab fa-github"></i></a>
-      <a href="https://www.linkedin.com/in/samrudh-rao-589159257/" target="_blank" rel="noopener"><i class="fab fa-linkedin"></i></a>
-      <a href="mailto:samrudhgrao@gmail.com"><i class="fas fa-envelope"></i></a>
+  <header class="site-header">
+    <div class="wrap bar">
+      <a href="#top" class="brand">Samrudh G Rao</a>
+      <nav aria-label="Main">
+        <ul class="nav-links" id="nav-links">
+          <li><a href="#about">About</a></li>
+          <li><a href="#experience">Experience</a></li>
+          <li><a href="#work">Work</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+      <a href="assets/Samrudh_G_Rao_Resume.pdf" class="btn btn-outline btn-small" target="_blank" rel="noopener">Resume</a>
+      <button class="menu-btn" id="hamburger" aria-controls="nav-links" aria-expanded="false">Menu</button>
     </div>
-    <button class="hamburger" id="hamburger"><i class="fas fa-bars"></i></button>
-  </nav>
+  </header>
 
-  <!-- HERO -->
-  <section class="hero" id="home">
-    <div class="hero-bg" aria-hidden="true">
-      <span class="orb orb-1"></span><span class="orb orb-2"></span><span class="orb orb-3"></span>
-      <div class="hero-grid"></div>
-    </div>
-    <div class="hero-content">
-      <p class="hero-greeting">Hi, I'm</p>
-      <h1 class="hero-name">Samrudh G Rao</h1>
-      <h2 class="hero-title">
-        <span class="typed-text" id="typed"></span><span class="cursor">|</span>
-      </h2>
-      <p class="hero-desc">
-        AI/ML Engineer with hands-on experience building LLM-integrated applications, computer vision systems, and enterprise workflow automation solutions.
-      </p>
-      <div class="hero-btns">
-        <a href="#projects" class="btn btn-primary">View Projects</a>
-        <a href="#contact" class="btn btn-outline">Get in Touch</a>
-        <a href="assets/Samrudh_G_Rao_Resume.pdf" download class="btn btn-outline btn-resume"><i class="fas fa-download"></i> Resume</a>
-      </div>
-      <div class="hero-social">
-        <a href="https://github.com/samrudhrao13" target="_blank" rel="noopener"><i class="fab fa-github"></i></a>
-        <a href="https://www.linkedin.com/in/samrudh-rao-589159257/" target="_blank" rel="noopener"><i class="fab fa-linkedin"></i></a>
-        <a href="mailto:samrudhgrao@gmail.com"><i class="fas fa-envelope"></i></a>
-        <a href="tel:+919986359969"><i class="fas fa-phone"></i></a>
-      </div>
-    </div>
-    <div class="hero-illustration">
-      <div class="code-card">
-        <div class="code-header">
-          <span class="dot red"></span><span class="dot yellow"></span><span class="dot green"></span>
-          <span class="code-filename">samrudh.js</span>
-        </div>
-        <pre class="code-body"><span class="kw">const</span> <span class="fn">developer</span> = {
-  <span class="key">name</span>: <span class="str">"Samrudh G Rao"</span>,
-  <span class="key">role</span>: <span class="str">"AI/ML Engineer"</span>,
-  <span class="key">stack</span>: [
-    <span class="str">"React"</span>, <span class="str">"Node.js"</span>,
-    <span class="str">"Python"</span>, <span class="str">"GROQ"</span>,
-    <span class="str">"Firebase"</span>, <span class="str">"GCP"</span>
-  ],
-  <span class="key">location</span>: <span class="str">"Bengaluru, India"</span>
-};</pre>
-      </div>
-    </div>
-  </section>
+  <main id="top">
 
-  <!-- ABOUT -->
-  <section class="section" id="about">
-    <div class="container">
-      <h2 class="section-title">About <span>Me</span></h2>
-      <div class="about-grid">
-        <div class="about-text">
-          <p>
-            I'm an AI/ML Engineer in Bengaluru, building LLM-powered products end to end on Google Cloud. B.E. in Computer Science from Jyothy Institute of Technology (VTU), 2026.
-          </p>
-          <p>
-            At SARN Technologies I run the operations platform behind sarntech.in and have shipped Sustain Ledger Partners and Airavik to production, plus an OCR and LLM platform for WRV Energy.
-          </p>
-          <p>
-            Outside tech: NCC Army Wing B & C Certificate holder, Rotaract Club Services Director, and Media & Photography Club core member.
-          </p>
-          <div class="hero-social" style="margin-top:1.5rem">
-            <a href="https://github.com/samrudhrao13" target="_blank" rel="noopener"><i class="fab fa-github"></i></a>
-            <a href="https://www.linkedin.com/in/samrudh-rao-589159257/" target="_blank" rel="noopener"><i class="fab fa-linkedin"></i></a>
-            <a href="mailto:samrudhgrao@gmail.com"><i class="fas fa-envelope"></i></a>
-          </div>
-          <div class="about-stats">
-            <div class="stat"><span class="stat-num">3</span><span class="stat-label">Companies</span></div>
-            <div class="stat"><span class="stat-num">8+</span><span class="stat-label">Projects</span></div>
+    <!-- HERO -->
+    <section class="hero">
+      <div class="wrap">
+        <div>
+          <h1>Samrudh G Rao</h1>
+          <p class="role">AI/ML Engineer at SARN Technologies, Bengaluru</p>
+          <p class="lead">I build and run production software for operations, compliance and finance teams. Two of my products are sold to businesses on subscription, and a third runs SARN's own day-to-day operations.</p>
+          <ul class="facts">
+            <li><strong>3</strong><span>products in production</span></li>
+            <li><strong>13,000+</strong><span>records in the operations platform</span></li>
+            <li><strong>40+</strong><span>staff on its HR modules</span></li>
+          </ul>
+          <div class="hero-actions">
+            <a href="assets/Samrudh_G_Rao_Resume.pdf" class="btn btn-primary" target="_blank" rel="noopener">View resume</a>
+            <a href="mailto:samrudhgrao@gmail.com" class="btn btn-outline">Email me</a>
           </div>
         </div>
-        <div class="about-photo-col">
-          <figure class="about-photo">
-            <img src="assets/profile.jpg" alt="Samrudh G Rao" />
-          </figure>
-          <div class="about-photo-meta">
-            <span class="about-photo-name">Samrudh G Rao</span>
-            <span class="location-tag"><i class="fas fa-map-marker-alt"></i> Bengaluru, India</span>
+        <figure class="hero-photo">
+          <img src="assets/profile.jpg" alt="Portrait of Samrudh G Rao" width="800" height="800" />
+        </figure>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="section" id="about">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <span class="eyebrow">About</span>
+          <h2>Engineer, close to the business</h2>
+        </div>
+        <div class="about-grid">
+          <div class="prose reveal">
+            <p>I graduated in Computer Science from Jyothy Institute of Technology in 2026 and joined SARN Technologies as an AI/ML Engineer. My work spans the whole life of a product, from learning how a team actually works to supporting the software once it is in their hands.</p>
+            <p>Most of what I build is software that teams depend on every day, such as invoicing, compliance filing and payroll. So I test what I ship, and I check AI output before it reaches users. Before SARN, I interned at Wirtgen Group, a John Deere company, on warehouse and CRM systems.</p>
+          </div>
+          <ul class="aside-list reveal">
+            <li><b>Based in</b><span>Bengaluru, India</span></li>
+            <li><b>NCC Army Wing</b><span>B and C certificates, 2022 – 2025</span></li>
+            <li><b>Rotaract Club of JIT</b><span>Club Services Director</span></li>
+            <li><b>Team Aakarshana</b><span>Core member, media and photography club</span></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- EDUCATION & CERTIFICATIONS -->
+    <section class="section" id="education">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <span class="eyebrow">Education and certifications</span>
+          <h2>Learning</h2>
+        </div>
+        <div class="two-col">
+          <div class="reveal">
+            <h3>Education</h3>
+            <ul class="items">
+              <li><img src="assets/edu-jyothy.png" alt="Jyothy Institute of Technology" class="item-logo" /><div><div class="item-title">B.E. Computer Science &amp; Engineering</div><div class="item-sub">Jyothy Institute of Technology (VTU)</div></div><span class="item-date">2022 – 2026</span></li>
+              <li><img src="assets/edu-base.png" alt="BASE PU College" class="item-logo" /><div><div class="item-title">Pre-University, PCMB</div><div class="item-sub">Sadhana PU College (BASE Integrated)</div></div><span class="item-date">2020 – 2022</span></li>
+              <li><img src="assets/edu-prarthana.png" alt="Prarthana Education Society" class="item-logo" /><div><div class="item-title">Schooling, CBSE</div><div class="item-sub">Prarthana School, Prarthana Education Society</div></div><span class="item-date"></span></li>
+            </ul>
+          </div>
+          <div class="reveal" id="certifications">
+            <h3>Certifications</h3>
+            <ul class="items">
+              <li><img src="assets/logo-atlassian.svg" alt="Atlassian" class="item-logo" /><div><div class="item-title">Atlassian Cloud Fundamentals (ACH-820)</div><div class="item-sub">Atlassian</div></div><span class="item-date">Dec 2026</span></li>
+              <li><img src="assets/logo-google.svg" alt="Google" class="item-logo" /><div><div class="item-title">Google Analytics Certification</div><div class="item-sub">Google · Credential ID 205097792</div></div><span class="item-date">Dec 2026</span></li>
+              <li><img src="assets/logo-pendo.png" alt="Pendo" class="item-logo" /><div><div class="item-title">Becoming an AI-native Product Manager</div><div class="item-sub">Pendo Learning Lab · Credential ID cmxzph3p30001abgj01cvzo6t</div></div><span class="item-date">Dec 2026</span></li>
+              <li><img src="assets/logo-aws.png" alt="AWS" class="item-logo" /><div><div class="item-title">AWS Academy Graduate, Cloud Developing</div><div class="item-sub">Amazon Web Services</div></div><span class="item-date">2025</span></li>
+              <li><img src="assets/logo-microsoft.png" alt="Microsoft" class="item-logo" /><div><div class="item-title">Career Essentials in Generative AI</div><div class="item-sub">Microsoft</div></div><span class="item-date">May 2024</span></li>
+              <li><img src="assets/logo-linkedin.png" alt="LinkedIn Learning" class="item-logo" /><div><div class="item-title">Introduction to Artificial Intelligence</div><div class="item-sub">LinkedIn Learning</div></div><span class="item-date"></span></li>
+              <li><img src="assets/logo-linkedin.png" alt="LinkedIn Learning" class="item-logo" /><div><div class="item-title">Agile Project Management</div><div class="item-sub">LinkedIn Learning</div></div><span class="item-date"></span></li>
+            </ul>
           </div>
         </div>
       </div>
-    </div>
-  </section>
+    </section>
 
-  <!-- EDUCATION -->
-  <section class="section section-alt" id="education">
-    <div class="container">
-      <h2 class="section-title">My <span>Education</span></h2>
-      <div class="edu-h">
-        <div class="edu-h-track"><div class="edu-h-fill"></div></div>
-        <div class="edu-h-items">
-
-          <div class="edu-h-item">
-            <div class="edu-h-year">Schooling</div>
-            <div class="edu-h-dot"></div>
-            <div class="edu-h-card">
-              <div class="edu-h-logo"><img src="assets/edu-prarthana.png" alt="Prarthana School logo" /></div>
-              <h4>Prarthana Education Society</h4>
-              <p>Prarthana School &nbsp;&middot;&nbsp; CBSE</p>
-            </div>
-          </div>
-
-          <div class="edu-h-item">
-            <div class="edu-h-year">2020 &ndash; 2022</div>
-            <div class="edu-h-dot"></div>
-            <div class="edu-h-card">
-              <div class="edu-h-logo"><img src="assets/edu-base.png" alt="BASE PU College logo" /></div>
-              <h4>Sadhana PU College</h4>
-              <p>BASE Integrated &nbsp;&middot;&nbsp; PCMB</p>
-            </div>
-          </div>
-
-          <div class="edu-h-item">
-            <div class="edu-h-year">2022 &ndash; 2026</div>
-            <div class="edu-h-dot"></div>
-            <div class="edu-h-card">
-              <div class="edu-h-logo"><img src="assets/edu-jyothy.png" alt="Jyothy Institute of Technology logo" /></div>
-              <h4>Jyothy Institute of Technology</h4>
-              <p>B.E. Computer Science &amp; Engineering, VTU</p>
-              <span class="edu-meta">Graduated June 2026</span>
-            </div>
-          </div>
-
+    <!-- EXPERIENCE -->
+    <section class="section" id="experience">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <span class="eyebrow">Experience</span>
+          <h2>Where I have worked</h2>
         </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- SKILLS -->
-  <section class="section section-alt" id="skills">
-    <div class="container">
-      <h2 class="section-title">Technical <span>Skills</span></h2>
-      <div class="skills-grid">
-        <div class="skill-card">
-          <h3><i class="fas fa-brain skill-h-ico"></i>AI / ML</h3>
-          <div class="skill-tags">
-            <span>LLM Integration</span><span><img src="assets/icons/openai.svg" alt="" class="sk-ico" loading="lazy" />OpenAI API</span><span><img src="assets/icons/groq.svg" alt="" class="sk-ico" loading="lazy" />Groq API</span><span>Llama 3.3</span><span>NLP</span><span>Computer Vision</span><span><img src="assets/icons/googlecloud.svg" alt="" class="sk-ico" loading="lazy" />OCR (Google Cloud Vision)</span><span><img src="assets/icons/yolo.svg" alt="" class="sk-ico" loading="lazy" />YOLOv5</span><span><img src="assets/icons/pytorch.svg" alt="" class="sk-ico" loading="lazy" />PyTorch</span><span><img src="assets/icons/opencv.svg" alt="" class="sk-ico" loading="lazy" />OpenCV</span><span>Face Recognition</span><span>AI Reporting</span><span>AI Output Validation</span>
-          </div>
-        </div>
-        <div class="skill-card">
-          <h3><i class="fas fa-vial skill-h-ico"></i>Testing &amp; QA</h3>
-          <div class="skill-tags">
-            <span>Manual Testing</span><span>Functional Testing</span><span>Regression Testing</span><span>Usability Testing</span><span>Test Case Execution</span><span>Defect Identification</span><span>Defect Tracking</span><span>Documentation</span><span><img src="assets/icons/postman.svg" alt="" class="sk-ico" loading="lazy" />Postman</span><span><img src="assets/icons/vitest.svg" alt="" class="sk-ico" loading="lazy" />Vitest</span>
-          </div>
-        </div>
-        <div class="skill-card">
-          <h3><i class="fas fa-code skill-h-ico"></i>Languages</h3>
-          <div class="skill-tags">
-            <span><img src="assets/icons/python.svg" alt="" class="sk-ico" loading="lazy" />Python</span><span><img src="assets/icons/javascript.svg" alt="" class="sk-ico" loading="lazy" />JavaScript</span><span><img src="assets/icons/typescript.svg" alt="" class="sk-ico" loading="lazy" />TypeScript</span><span>SQL</span><span><img src="assets/icons/c.svg" alt="" class="sk-ico" loading="lazy" />C</span><span><img src="assets/icons/html5.svg" alt="" class="sk-ico" loading="lazy" />HTML</span><span><img src="assets/icons/css3.svg" alt="" class="sk-ico" loading="lazy" />CSS</span>
-          </div>
-        </div>
-        <div class="skill-card">
-          <h3><i class="fas fa-layer-group skill-h-ico"></i>Frontend &amp; Mobile</h3>
-          <div class="skill-tags">
-            <span><img src="assets/icons/react.svg" alt="" class="sk-ico" loading="lazy" />React.js</span><span><img src="assets/icons/nextjs.svg" alt="" class="sk-ico" loading="lazy" />Next.js</span><span><img src="assets/icons/vite.svg" alt="" class="sk-ico" loading="lazy" />Vite</span><span><img src="assets/icons/tailwindcss.svg" alt="" class="sk-ico" loading="lazy" />Tailwind CSS</span><span><img src="assets/icons/bootstrap.svg" alt="" class="sk-ico" loading="lazy" />Bootstrap</span><span><img src="assets/icons/jquery.svg" alt="" class="sk-ico" loading="lazy" />jQuery</span><span><img src="assets/icons/reactrouter.svg" alt="" class="sk-ico" loading="lazy" />React Router</span><span><img src="assets/icons/flutter.svg" alt="" class="sk-ico" loading="lazy" />Flutter</span><span><img src="assets/icons/expo.svg" alt="" class="sk-ico" loading="lazy" />React Native / Expo</span><span><img src="assets/icons/capacitor.svg" alt="" class="sk-ico" loading="lazy" />Capacitor (Android)</span>
-          </div>
-        </div>
-        <div class="skill-card">
-          <h3><i class="fas fa-server skill-h-ico"></i>Backend &amp; APIs</h3>
-          <div class="skill-tags">
-            <span><img src="assets/icons/nodejs.svg" alt="" class="sk-ico" loading="lazy" />Node.js</span><span><img src="assets/icons/express.svg" alt="" class="sk-ico" loading="lazy" />Express.js</span><span><img src="assets/icons/fastapi.svg" alt="" class="sk-ico" loading="lazy" />FastAPI</span><span><img src="assets/icons/flask.svg" alt="" class="sk-ico" loading="lazy" />Python Flask</span><span><img src="assets/icons/pydantic.svg" alt="" class="sk-ico" loading="lazy" />Pydantic</span><span><img src="assets/icons/sqlalchemy.svg" alt="" class="sk-ico" loading="lazy" />SQLAlchemy</span><span><img src="assets/icons/jwt.svg" alt="" class="sk-ico" loading="lazy" />JWT Auth</span><span>REST APIs</span><span>Nodemailer</span><span>node-cron</span><span>PDF &amp; Excel generation</span>
-          </div>
-        </div>
-        <div class="skill-card">
-          <h3><i class="fas fa-database skill-h-ico"></i>Databases</h3>
-          <div class="skill-tags">
-            <span><img src="assets/icons/firebase.png" alt="" class="sk-ico" loading="lazy" />Firestore</span><span><img src="assets/icons/mongodb.svg" alt="" class="sk-ico" loading="lazy" />MongoDB</span><span><img src="assets/icons/mysql.svg" alt="" class="sk-ico" loading="lazy" />MySQL</span><span><img src="assets/icons/mssql.svg" alt="" class="sk-ico" loading="lazy" />MS SQL Server 2025</span><span><img src="assets/icons/sqlite.svg" alt="" class="sk-ico" loading="lazy" />SQLite</span>
-          </div>
-        </div>
-        <div class="skill-card">
-          <h3><i class="fas fa-cloud skill-h-ico"></i>Cloud &amp; DevOps</h3>
-          <div class="skill-tags">
-            <span><img src="assets/icons/googlecloud.svg" alt="" class="sk-ico" loading="lazy" />Google Cloud Run</span><span><img src="assets/icons/firebase.png" alt="" class="sk-ico" loading="lazy" />Firebase Hosting &amp; Auth</span><span><img src="assets/icons/aws.svg" alt="" class="sk-ico" loading="lazy" />AWS</span><span><img src="assets/icons/docker.svg" alt="" class="sk-ico" loading="lazy" />Docker</span><span><img src="assets/icons/github.svg" alt="" class="sk-ico" loading="lazy" />GitHub</span><span><img src="assets/icons/googledrive.svg" alt="" class="sk-ico" loading="lazy" />Google Drive API</span>
-          </div>
-        </div>
-        <div class="skill-card">
-          <h3><i class="fab fa-microsoft skill-h-ico"></i>Microsoft Power Platform</h3>
-          <div class="skill-tags">
-            <span><img src="assets/icons/powerapps.svg" alt="" class="sk-ico" loading="lazy" />Power Apps</span><span><img src="assets/icons/powerautomate.svg" alt="" class="sk-ico" loading="lazy" />Power Automate</span><span><img src="assets/icons/sharepoint.svg" alt="" class="sk-ico" loading="lazy" />SharePoint</span><span><img src="assets/icons/powerbi.svg" alt="" class="sk-ico" loading="lazy" />Power BI</span><span><img src="assets/icons/mssql.svg" alt="" class="sk-ico" loading="lazy" />MS SQL Server 2025</span>
-          </div>
-        </div>
-        <div class="skill-card">
-          <h3><i class="fas fa-plug skill-h-ico"></i>Tools &amp; AI Assistants</h3>
-          <div class="skill-tags">
-            <span><img src="assets/icons/whatsapp.svg" alt="" class="sk-ico" loading="lazy" />WhatsApp Cloud API</span><span><img src="assets/icons/formspree.svg" alt="" class="sk-ico" loading="lazy" />Formspree</span><span><img src="assets/icons/gmail.svg" alt="" class="sk-ico" loading="lazy" />Gmail SMTP</span><span><img src="assets/icons/googlesheets.svg" alt="" class="sk-ico" loading="lazy" />Google Sheets</span><span><img src="assets/icons/googlemaps.svg" alt="" class="sk-ico" loading="lazy" />Google Maps</span><span><img src="assets/icons/searchconsole.svg" alt="" class="sk-ico" loading="lazy" />Search Console / SEO</span><span><img src="assets/icons/figma.svg" alt="" class="sk-ico" loading="lazy" />Figma</span><span><img src="assets/icons/claude.svg" alt="" class="sk-ico" loading="lazy" />Claude Code</span><span>Antigravity</span><span><img src="assets/icons/openai.svg" alt="" class="sk-ico" loading="lazy" />Codex</span>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- EXPERIENCE -->
-  <section class="section" id="experience">
-    <div class="container">
-      <h2 class="section-title">Professional <span>Experience</span></h2>
-      <div class="exp-timeline">
-
-        <!-- SARN Current -->
-        <div class="exp-card">
-          <div class="exp-header">
-            <div class="exp-main">
-              <img src="assets/sarn-logo.png" alt="SARN Technologies logo" class="exp-logo" />
-              <div>
-              <div class="exp-title-row">
-                <h3>AI/ML Engineer</h3>
-                <span class="exp-badge current">Current</span>
-              </div>
-              <p class="exp-company">SARN Technologies Pvt. Ltd. &nbsp;·&nbsp; Full-time &nbsp;·&nbsp; Bengaluru, India</p>
-              <p class="exp-date"><i class="fas fa-calendar-alt"></i> May 2026 – Present &nbsp;·&nbsp; On-site</p>
-              </div>
-            </div>
-            <div class="exp-tech-stack">
-              <span>React 18</span><span>Node.js</span><span>Python Flask</span><span>FastAPI</span><span>Groq LLaMA</span><span>Firestore</span><span>Firebase Hosting</span><span>Google Cloud Run</span><span>JWT</span>
-            </div>
-          </div>
-          <p class="exp-summary">Employed full-time as an AI/ML Engineer. I design, build and run the company's internal platform and client-facing products, from LLM-powered document processing to multi-tenant SaaS, and support them in production on Google Cloud.</p>
-          <div class="exp-projects">
-            <div class="exp-project">
-              <h4>Operations Platform (sarntech.in)</h4>
-              <ul>
-                <li>Run the platform behind the company's daily work: three document workflows (SLA/SDS, Data Queue, Batch) covering 13,000+ records, plus an HR suite for 40+ users.</li>
-                <li>React 18 and Node.js/Express on three Google Cloud Run services, with Firestore, JWT role-based access and Firebase Hosting.</li>
-                <li>Cut Firestore read volume with TTL caching and automated Google Drive archival.</li>
-              </ul>
-            </div>
-            <div class="exp-project">
-              <h4>AI-Powered SDS Scanner &amp; Assistant</h4>
-              <ul>
-                <li>Python Flask microservice using Groq LLaMA to extract fields and detect GHS pictograms from SDS PDFs.</li>
-                <li>Chatbot for SDS translation and Q&amp;A on encrypted PDFs. AI output is checked by hand, with regression checks after each integration change.</li>
-              </ul>
-            </div>
-            <div class="exp-project">
-              <h4>Sustain Ledger Partners (client product)</h4>
-              <ul>
-                <li>Multi-tenant GST invoicing SaaS with a FastAPI backend, React web app and native Android app, serving several independent companies.</li>
-                <li>Own it end to end: API design, deployment on Cloud Run and ongoing production support.</li>
-              </ul>
-            </div>
-            <div class="exp-project">
-              <h4>Airavik (client product)</h4>
-              <ul>
-                <li>Multi-tenant practice-management platform for CA and audit firms: GST, TDS and PT compliance workflows, GST reconciliation, HR/payroll and a tamper-evident audit log.</li>
-                <li>React 18 and Node.js/Express on Cloud Run with Firestore and Firebase Auth, live in production.</li>
-              </ul>
-            </div>
-          </div>
-        </div>
-
-        <!-- Wirtgen -->
-        <div class="exp-card">
-          <div class="exp-header">
-            <div class="exp-main">
-              <img src="assets/wirtgen-logo.png" alt="Wirtgen Group logo" class="exp-logo" />
-              <div>
-              <h3>Software Development & Digitalization Intern</h3>
-              <p class="exp-company">Wirtgen Group (A John Deere Company) &nbsp;·&nbsp; Internship &nbsp;·&nbsp; Pune, India</p>
-              <p class="exp-date"><i class="fas fa-calendar-alt"></i> Jan 2026 – May 2026 &nbsp;·&nbsp; 5 mos &nbsp;·&nbsp; On-site</p>
-              </div>
-            </div>
-            <div class="exp-tech-stack">
-              <span>React.js</span><span>Node.js</span><span>Firebase</span><span>MS SQL Server 2025</span><span>Power Apps</span><span>Power Automate</span><span>SharePoint</span>
-            </div>
-          </div>
-          <p class="exp-summary">Worked within the Customer Support & Digitalization team to develop enterprise applications, automate workflows, support CRM operations, and contribute to digital transformation initiatives.</p>
-          <div class="exp-projects">
-            <div class="exp-project">
-              <h4>QR Warehouse Management System</h4>
-              <ul>
-                <li>Developed frontend interfaces and integrated backend services for warehouse operations.</li>
-                <li>Implemented QR-based visitor tracking and automated check-in/check-out workflows.</li>
-                <li>Integrated MS SQL Server for data storage, reporting, and operational monitoring.</li>
-                <li>Performed functional and usability testing on newly built modules, executing test cases and validating data accuracy before deployment.</li>
-              </ul>
-            </div>
-            <div class="exp-project">
-              <h4>Telemarketing Feedback Management System</h4>
-              <ul>
-                <li>Developed workflow-driven applications using Microsoft Power Apps.</li>
-                <li>Automated approval and notification processes using Power Automate.</li>
-                <li>Integrated SharePoint for centralized data management and collaboration.</li>
-              </ul>
-            </div>
-            <div class="exp-project">
-              <h4>JDOC Operations & CRM Support</h4>
-              <ul>
-                <li>Supported John Deere Operations Center (JDOC) activities including machine monitoring, dashboard management, data validation, and analysis.</li>
-                <li>Participated in user account management, machine migration, and operational reporting.</li>
-              </ul>
-            </div>
-          </div>
-        </div>
-
-        <!-- SARN Intern -->
-        <div class="exp-card">
-          <div class="exp-header">
-            <div class="exp-main">
-              <img src="assets/sarn-logo.png" alt="SARN Technologies logo" class="exp-logo" />
-              <div>
-              <h3>Full-Stack Developer Intern</h3>
-              <p class="exp-company">SARN Technologies Pvt. Ltd. &nbsp;·&nbsp; Internship &nbsp;·&nbsp; Bengaluru, India</p>
-              <p class="exp-date"><i class="fas fa-calendar-alt"></i> Jul 2025 – Dec 2025 &nbsp;·&nbsp; 6 mos &nbsp;·&nbsp; Hybrid</p>
-              </div>
-            </div>
-            <div class="exp-tech-stack">
-              <span>React.js</span><span>Node.js</span><span>Firebase</span>
-            </div>
-          </div>
-          <div class="exp-projects">
-            <div class="exp-project">
-              <ul>
-                <li>Built the initial frontend and backend architecture for an enterprise workflow automation platform using React, Node.js, and Firebase.</li>
-                <li>Implemented core operational modules and data-integration features, testing and debugging functionality across modules prior to release.</li>
-              </ul>
-            </div>
-          </div>
-        </div>
-
-        <!-- Vanillakart -->
-        <div class="exp-card">
-          <div class="exp-header">
-            <div class="exp-main">
-              <img src="assets/vanillakart-logo.png" alt="Vanillakart logo" class="exp-logo" />
-              <div>
-              <h3>Web Developer Intern</h3>
-              <p class="exp-company">Vanillakart &nbsp;·&nbsp; Internship &nbsp;·&nbsp; Bengaluru, India</p>
-              <p class="exp-date"><i class="fas fa-calendar-alt"></i> May 2024 – Nov 2025 &nbsp;·&nbsp; 1 yr 7 mos &nbsp;·&nbsp; Remote</p>
-              </div>
-            </div>
-            <div class="exp-tech-stack">
-              <span>HTML</span><span>CSS</span><span>JavaScript</span><span>Bootstrap</span><span>jQuery</span>
-            </div>
-          </div>
-          <div class="exp-projects">
-            <div class="exp-project">
-              <ul>
-                <li>Designed and implemented responsive web pages aligned with VanillaKart's branding to enhance user experience and drive customer engagement.</li>
-                <li>Built feature-rich web interfaces using modern front-end frameworks including Bootstrap and jQuery.</li>
-                <li>Contributed to web performance optimization, SEO strategies, and content management systems.</li>
-                <li>Participated in code reviews, debugging sessions, and collaborative development workflows.</li>
-              </ul>
-            </div>
-          </div>
-        </div>
-
-      </div>
-    </div>
-  </section>
-
-  <!-- PROJECTS -->
-  <section class="section section-alt" id="projects">
-    <div class="container">
-      <h2 class="section-title">Featured <span>Projects</span></h2>
-      <div class="projects-grid">
-
-        <div class="project-card project-card-link">
-          <div class="project-top">
-            <img src="assets/sustain-ledger-icon.png" alt="Sustain Ledger Partners logo" class="project-logo" />
-            <div class="project-links">
-              <span class="project-badge deployed">Live in production</span>
-            </div>
-          </div>
-          <h3><a href="sustain-ledger.html" class="card-stretch">Sustain Ledger Partners</a></h3>
-          <a href="https://sustainledger.in" target="_blank" rel="noopener" class="project-domain"><i class="fas fa-globe"></i> sustainledger.in</a>
-          <p>Multi-tenant, GST-compliant invoicing SaaS for Indian businesses, built solo end to end: FastAPI backend, React web app and native Android app on Google Cloud.</p>
-          <div class="project-tags">
-            <span>FastAPI</span><span>React 18</span><span>Capacitor</span><span>Firestore</span><span>Cloud Run</span>
-          </div>
-          <span class="project-more">View case study <i class="fas fa-arrow-right"></i></span>
-        </div>
-
-        <div class="project-card project-card-link">
-          <div class="project-top">
-            <img src="assets/sarn-logo.png" alt="SARN Technologies logo" class="project-logo" />
-            <div class="project-links">
-              <span class="project-badge deployed">Live in production</span>
-            </div>
-          </div>
-          <h3><a href="sarn-platform.html" class="card-stretch">SARN Technologies Platform</a></h3>
-          <a href="https://sarntech.in" target="_blank" rel="noopener" class="project-domain"><i class="fas fa-globe"></i> sarntech.in</a>
-          <p>Operations platform running an entire SDS compliance company: document-processing workflows (13,000+ records) and a full HR suite, built solo on Node.js, React and Google Cloud Run.</p>
-          <div class="project-tags">
-            <span>React 18</span><span>Node.js</span><span>Firestore</span><span>Cloud Run</span><span>Groq LLM</span>
-          </div>
-          <span class="project-more">View case study <i class="fas fa-arrow-right"></i></span>
-        </div>
-
-        <div class="project-card project-card-link">
-          <div class="project-top">
-            <img src="assets/airavik-mark.png" alt="Airavik logo" class="project-logo logo-tile" />
-            <div class="project-links">
-              <span class="project-badge deployed">Live in production</span>
-            </div>
-          </div>
-          <h3><a href="airavik.html" class="card-stretch">Airavik: Practice Management for CA Firms</a></h3>
-          <a href="https://airavik.web.app" target="_blank" rel="noopener" class="project-domain"><i class="fas fa-globe"></i> airavik.web.app</a>
-          <p>Multi-tenant SaaS for chartered accountancy and audit firms: statutory compliance workflows, GST reconciliation, HR/payroll and an immutable audit log in one system.</p>
-          <div class="project-tags">
-            <span>React 18</span><span>Node.js</span><span>Firestore</span><span>Cloud Run</span><span>Firebase Auth</span>
-          </div>
-          <span class="project-more">View case study <i class="fas fa-arrow-right"></i></span>
-        </div>
-
-        <div class="project-card project-card-link">
-          <div class="project-top">
-            <img src="assets/wrv-mark.png" alt="WRV Energy logo" class="project-logo" />
-            <div class="project-links">
-              <span class="project-badge deployed">Website live</span>
-            </div>
-          </div>
-          <h3><a href="wrv-energy.html" class="card-stretch">WRV Energy: IoT Monitoring Platform</a></h3>
-          <a href="https://wrvenergy.com" target="_blank" rel="noopener" class="project-domain"><i class="fas fa-globe"></i> wrvenergy.com</a>
-          <p>Multi-asset monitoring platform that reads utility bills and equipment displays with OCR and an LLM, plus the company's live website.</p>
-          <div class="project-tags">
-            <span>FastAPI</span><span>Next.js 14</span><span>Expo</span><span>Cloud Vision</span><span>Llama 3.3</span>
-          </div>
-          <span class="project-more">View case study <i class="fas fa-arrow-right"></i></span>
-        </div>
-
-        <div class="project-card">
-          <div class="project-top">
-            <i class="fas fa-graduation-cap project-icon"></i>
-            <div class="project-links">
-              <span class="project-badge deployed">Deployed</span>
-            </div>
-          </div>
-          <h3>Scheduloop ERP</h3>
-          <p>AI-powered institution ERP deployed at JIT with approval workflows, geo-tagged attendance, venue booking, face recognition, LLM-powered event report generation, and automated email/SMS notifications. Executed test cases and identified defects across approval workflows and attendance modules prior to deployment.</p>
-          <div class="project-tags">
-            <span>Flutter</span><span>Node.js</span><span>Firebase</span><span>LLM</span><span>Face Recognition</span>
-          </div>
-        </div>
-
-        <div class="project-card">
-          <div class="project-top">
-            <i class="fas fa-shield-virus project-icon"></i>
-            <div class="project-links">
-              <span class="project-badge">AI/ML</span>
-            </div>
-          </div>
-          <h3>Face Mask Detection</h3>
-          <p>Real-time object detection system using YOLOv5 (PyTorch) and OpenCV to classify masked/unmasked individuals in live video streams. Validated model accuracy and consistency across varied lighting and occlusion test scenarios.</p>
-          <div class="project-tags">
-            <span>Python</span><span>YOLOv5</span><span>PyTorch</span><span>OpenCV</span>
-          </div>
-        </div>
-
-        <div class="project-card">
-          <div class="project-top">
-            <i class="fas fa-robot project-icon"></i>
-            <div class="project-links">
-              <span class="project-badge">NLP</span>
-            </div>
-          </div>
-          <h3>AI Student Chatbot</h3>
-          <p>Conversational AI chatbot built with NLP techniques and AI APIs to assist students with queries, resource discovery, and information retrieval. Tested and validated chatbot responses for correctness and relevance, iterating on prompts to reduce inaccurate outputs.</p>
-          <div class="project-tags">
-            <span>Python</span><span>NLP</span><span>AI APIs</span>
-          </div>
-        </div>
-
-        <div class="project-card">
-          <div class="project-top">
-            <i class="fas fa-gamepad project-icon"></i>
-            <div class="project-links">
-              <span class="project-badge">AI</span>
-            </div>
-          </div>
-          <h3>AI Game Logic System</h3>
-          <p>AI-driven game logic system implementing intelligent decision-making algorithms for autonomous in-game agents.</p>
-          <div class="project-tags">
-            <span>Python</span><span>AI</span><span>Algorithms</span>
-          </div>
-        </div>
-
-      </div>
-    </div>
-  </section>
-
-  <!-- GITHUB ACTIVITY -->
-  <section class="section" id="activity">
-    <div class="container">
-      <h2 class="section-title">GitHub <span>Activity</span></h2>
-      <div class="gh-card">
-        <div class="gh-head">
-          <div class="gh-total"><span id="gh-total">&hellip;</span><small>contributions in the last year</small></div>
-          <a href="https://github.com/samrudhrao13" target="_blank" rel="noopener" class="gh-link"><i class="fab fa-github"></i> @samrudhrao13</a>
-        </div>
-        <div class="gh-scroll">
-          <div class="gh-months" id="gh-months" aria-hidden="true"></div>
-          <div class="gh-grid" id="gh-grid" role="img" aria-label="GitHub contribution graph for the last year"></div>
-        </div>
-        <div class="gh-legend" aria-hidden="true">Less <i class="l0"></i><i class="l1"></i><i class="l2"></i><i class="l3"></i><i class="l4"></i> More</div>
-      </div>
-    </div>
-  </section>
-
-  <!-- CERTIFICATIONS -->
-  <section class="section" id="certifications">
-    <div class="container">
-      <h2 class="section-title">Certifications & <span>Leadership</span></h2>
-      <div class="cert-grid">
-        <div class="cert-card">
-          <div class="cert-icons"><img src="assets/logo-aws.png" alt="AWS logo" class="badge-logo" /></div>
-          <h4>AWS Academy Graduate</h4>
-          <p>Cloud Developing — Amazon Web Services (2025)</p>
-        </div>
-        <div class="cert-card">
-          <div class="cert-icons"><img src="assets/logo-microsoft.png" alt="Microsoft logo" class="badge-logo" /></div>
-          <h4>Career Essentials in Generative AI</h4>
-          <p>Microsoft (May 2024)</p>
-        </div>
-        <div class="cert-card">
-          <div class="cert-icons"><img src="assets/logo-linkedin.png" alt="LinkedIn logo" class="badge-logo" /></div>
-          <h4>Introduction to Artificial Intelligence</h4>
-          <p>LinkedIn Learning</p>
-        </div>
-        <div class="cert-card">
-          <div class="cert-icons"><img src="assets/logo-linkedin.png" alt="LinkedIn logo" class="badge-logo" /></div>
-          <h4>Agile Project Management</h4>
-          <p>LinkedIn Learning</p>
-        </div>
-      </div>
-
-      <div class="leadership-grid">
-        <div class="lead-item">
-          <div class="lead-icons"><img src="assets/logo-rotaract.png" alt="Rotaract Club of JIT logo" class="badge-logo" /></div>
-          <div>
-            <h4>Club Services Director</h4>
-            <p>Rotaract Club of JIT</p>
-          </div>
-        </div>
-        <div class="lead-item">
-          <div class="lead-icons"><img src="assets/logo-aakarshana.png" alt="Team Aakarshana logo" class="badge-logo" /></div>
-          <div>
-            <h4>Core Member</h4>
-            <p>Team Aakarshana — Media & Photography Club</p>
-          </div>
-        </div>
-        <div class="lead-item">
-          <div class="lead-icons"><img src="assets/logo-ncc.png" alt="NCC logo" class="badge-logo" /></div>
-          <div>
-            <h4>NCC Army Wing</h4>
-            <p>B & C Certificate Holder &nbsp;·&nbsp; Oct 2022 – Oct 2025</p>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- CONTACT -->
-  <section class="section section-alt" id="contact">
-    <div class="container">
-      <h2 class="section-title">Get In <span>Touch</span></h2>
-      <p class="contact-intro">Have a question or just want to say hi? Feel free to reach out.</p>
-      <div class="contact-grid">
-        <div class="contact-info">
-          <div class="contact-item">
-            <i class="fas fa-envelope"></i>
+        <ul class="jobs">
+          <li class="reveal">
+            <img src="assets/sarn-logo.png" alt="SARN Technologies" class="org-logo" />
             <div>
-              <h4>Email</h4>
-              <a href="mailto:samrudhgrao@gmail.com">samrudhgrao@gmail.com</a>
+              <div class="job-head"><h3>AI/ML Engineer</h3><span class="job-dates">May 2026 – Present</span></div>
+              <p class="job-org">SARN Technologies Pvt. Ltd. · Bengaluru · Full-time</p>
+              <ul class="bullets">
+                <li>Met the operations, finance, HR, admin and business development teams to learn how each one works, and used that to plan SARN's internal platform.</li>
+                <li>Built three of SARN's live products: the operations platform, Airavik and Sustain Ledger Partners.</li>
+                <li>Look after the HR modules for 40+ staff and fix the attendance, leave and payroll issues they raise.</li>
+                <li>Handle client calls, support requests and escalations, and make the flyers and demo videos for our products.</li>
+              </ul>
             </div>
-          </div>
-          <div class="contact-item">
-            <i class="fas fa-phone"></i>
+          </li>
+          <li class="reveal">
+            <img src="assets/wirtgen-logo.png" alt="Wirtgen Group" class="org-logo" />
             <div>
-              <h4>Phone</h4>
-              <a href="tel:+919986359969">+91 99863 59969</a>
+              <div class="job-head"><h3>Software Development &amp; Digitalization Intern</h3><span class="job-dates">Jan 2026 – May 2026</span></div>
+              <p class="job-org">Wirtgen Group, a John Deere company · Pune</p>
+              <ul class="bullets">
+                <li>Built the frontend for a QR visitor check-in and check-out system, linked it to MS SQL Server and tested it before go-live.</li>
+                <li>Built a telemarketing feedback app in Power Apps, with Power Automate for approvals and SharePoint for data.</li>
+                <li>Supported JDOC and CRM operations: machine dashboards, data checks, user accounts and machine migrations.</li>
+              </ul>
             </div>
-          </div>
-          <div class="contact-item">
-            <i class="fab fa-linkedin"></i>
+          </li>
+          <li class="reveal">
+            <img src="assets/sarn-logo.png" alt="SARN Technologies" class="org-logo" />
             <div>
-              <h4>LinkedIn</h4>
-              <a href="https://www.linkedin.com/in/samrudh-rao-589159257/" target="_blank" rel="noopener">samrudh-rao-589159257</a>
+              <div class="job-head"><h3>Full-Stack Developer Intern</h3><span class="job-dates">Jul 2025 – Dec 2025</span></div>
+              <p class="job-org">SARN Technologies Pvt. Ltd. · Bengaluru</p>
+              <ul class="bullets">
+                <li>Set up the first frontend and backend of what became SARN's workflow platform (React, Node.js, Firebase).</li>
+              </ul>
             </div>
-          </div>
-          <div class="contact-item">
-            <i class="fab fa-github"></i>
-            <div>
-              <h4>GitHub</h4>
-              <a href="https://github.com/samrudhrao13" target="_blank" rel="noopener">samrudhrao13</a>
-            </div>
-          </div>
-          <div class="contact-item">
-            <i class="fas fa-map-marker-alt"></i>
-            <div>
-              <h4>Location</h4>
-              <span>Bengaluru, Karnataka, India</span>
-            </div>
-          </div>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- SELECTED WORK -->
+    <section class="section" id="work">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <span class="eyebrow">Selected work</span>
+          <h2>Products I have built</h2>
+          <p>Each one has a case study covering the problem, what I built and how it runs today.</p>
         </div>
 
-        <div class="contact-form-wrapper">
-          <div class="fs-success" data-fs-success></div>
-          <div class="fs-error" data-fs-error></div>
+        <div class="work-grid">
+          <article class="work-card reveal">
+            <a href="sustain-ledger.html" class="work-thumb" tabindex="-1" aria-hidden="true"><img src="assets/covers/sustain-ledger.svg" alt="" width="800" height="500" loading="lazy" /></a>
+            <div class="work-body">
+              <div class="work-meta"><span class="status">In production</span><span>Built end to end</span></div>
+              <h3>Sustain Ledger Partners</h3>
+              <p>GST invoicing for small and mid-size businesses. 10+ companies use it on subscription, each with its own data, branding and users. Invoices go out by email or WhatsApp, and it also runs as an Android app.</p>
+              <p class="work-stack">FastAPI · React · Android (Capacitor) · Google Cloud</p>
+              <div class="work-links"><a href="sustain-ledger.html">Read case study</a><a href="https://sustainledger.in" target="_blank" rel="noopener">sustainledger.in ↗</a></div>
+            </div>
+          </article>
 
-          <form class="contact-form" id="contact-form">
-            <div class="form-group">
-              <input type="text" name="name" placeholder="Your Name" data-fs-field required />
-              <span class="field-error" data-fs-error="name"></span>
+          <article class="work-card reveal">
+            <a href="airavik.html" class="work-thumb" tabindex="-1" aria-hidden="true"><img src="assets/covers/airavik.svg" alt="" width="800" height="500" loading="lazy" /></a>
+            <div class="work-body">
+              <div class="work-meta"><span class="status">In production</span><span>Developer</span></div>
+              <h3>Airavik</h3>
+              <p>Practice management for CA firms. Tracks GST, TDS and PT filings stage by stage, matches GSTR-2B against purchase registers and logs every change. Used by 5+ firms on subscription.</p>
+              <p class="work-stack">React · Node.js · Firestore · Google Cloud Run</p>
+              <div class="work-links"><a href="airavik.html">Read case study</a><a href="https://airavik.web.app" target="_blank" rel="noopener">airavik.web.app ↗</a></div>
             </div>
-            <div class="form-group">
-              <input type="email" name="email" placeholder="Your Email" data-fs-field required />
-              <span class="field-error" data-fs-error="email"></span>
+          </article>
+
+          <article class="work-card reveal">
+            <a href="sarn-platform.html" class="work-thumb" tabindex="-1" aria-hidden="true"><img src="assets/covers/sarn-platform.svg" alt="" width="800" height="500" loading="lazy" /></a>
+            <div class="work-body">
+              <div class="work-meta"><span class="status">In production</span><span>Started and built</span></div>
+              <h3>SARN Operations Platform</h3>
+              <p>One system for operations, finance, HR, admin and business development. It holds 13,000+ records across three document workflows and runs HR for 40+ staff, with an AI scanner that reads safety data sheets.</p>
+              <p class="work-stack">React · Node.js · Groq Llama · Google Cloud Run</p>
+              <div class="work-links"><a href="sarn-platform.html">Read case study</a><a href="https://sarntech.in" target="_blank" rel="noopener">sarntech.in ↗</a></div>
             </div>
-            <div class="form-group">
-              <textarea rows="5" name="message" placeholder="Your Message" data-fs-field required></textarea>
-              <span class="field-error" data-fs-error="message"></span>
+          </article>
+
+          <article class="work-card reveal">
+            <a href="wrv-energy.html" class="work-thumb" tabindex="-1" aria-hidden="true"><img src="assets/covers/wrv-energy.svg" alt="" width="800" height="500" loading="lazy" /></a>
+            <div class="work-body">
+              <div class="work-meta"><span class="status">Website live</span><span>Developer, hosting and marketing</span></div>
+              <h3>WRV Energy Portal</h3>
+              <p>Reads utility bills and equipment displays with OCR and an LLM, and a person checks each value before it is saved. I also built the company website and its SEO, all in one month.</p>
+              <p class="work-stack">FastAPI · Next.js · Google Cloud Vision · Llama 3.3</p>
+              <div class="work-links"><a href="wrv-energy.html">Read case study</a><a href="https://wrvenergy.com" target="_blank" rel="noopener">wrvenergy.com ↗</a></div>
             </div>
-            <button type="submit" class="btn btn-primary" data-fs-submit-btn>
-              Send Message <i class="fas fa-paper-plane"></i>
-            </button>
-          </form>
+          </article>
+        </div>
+
+        <div class="rows reveal">
+          <h3>Other projects</h3>
+          <div class="row">
+            <div class="row-title">Scheduloop ERP <small>used at JIT</small></div>
+            <div class="row-desc">Backend for approvals, geo-tagged attendance and venue booking, with face recognition.</div>
+            <div class="row-meta">Flutter · Node.js · Firebase</div>
+          </div>
+          <div class="row">
+            <div class="row-title">Face Mask Detection</div>
+            <div class="row-desc">Real-time detection of masked and unmasked faces in live video, tested across lighting and occlusion.</div>
+            <div class="row-meta">Python · YOLOv5 · OpenCV</div>
+          </div>
+          <div class="row">
+            <div class="row-title">AI Student Chatbot</div>
+            <div class="row-desc">Answers student questions and points to resources. Prompts were tuned to cut wrong answers.</div>
+            <div class="row-meta">Python · NLP</div>
+          </div>
+          <div class="row">
+            <div class="row-title">AI Game Logic System</div>
+            <div class="row-desc">Decision-making logic for autonomous in-game agents.</div>
+            <div class="row-meta">Python</div>
+          </div>
         </div>
       </div>
-    </div>
-  </section>
+    </section>
 
-  <!-- FOOTER -->
-  <footer class="footer">
-    <p>Designed & Built by <span>Samrudh G Rao</span></p>
-    <div class="footer-social">
-      <a href="https://github.com/samrudhrao13" target="_blank" rel="noopener"><i class="fab fa-github"></i></a>
-      <a href="https://www.linkedin.com/in/samrudh-rao-589159257/" target="_blank" rel="noopener"><i class="fab fa-linkedin"></i></a>
-      <a href="mailto:samrudhgrao@gmail.com"><i class="fas fa-envelope"></i></a>
+    <!-- SKILLS -->
+    <section class="section" id="skills">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <span class="eyebrow">Skills</span>
+          <h2>What I work with</h2>
+        </div>
+        <dl class="deflist reveal">
+          <div><dt>Business</dt><dd>Requirement gathering, feature planning, client demos and support, escalation handling, lead generation, flyers and demo videos</dd></div>
+          <div><dt>Software</dt><dd>Python, JavaScript, SQL, React, Next.js, Node.js, Express, FastAPI, Flask, Flutter</dd></div>
+          <div><dt>AI</dt><dd>LLM integration (Groq, Llama), OCR (Google Cloud Vision), face recognition, OpenCV</dd></div>
+          <div><dt>Data and tools</dt><dd>MS SQL Server, MySQL, Firestore, Power Apps, Power Automate, SharePoint, Google Cloud Run, Firebase, AWS, Docker, Git</dd></div>
+          <div><dt>Testing</dt><dd>Functional and regression testing, defect tracking, documentation</dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <!-- GITHUB ACTIVITY -->
+    <section class="section" id="activity">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <span class="eyebrow">Activity</span>
+          <h2>GitHub contributions</h2>
+        </div>
+        <div class="gh-card reveal">
+          <div class="gh-head">
+            <div class="gh-total"><span id="gh-total">&hellip;</span><small>contributions in the last year</small></div>
+            <a href="https://github.com/samrudhrao13" target="_blank" rel="noopener" class="gh-link">github.com/samrudhrao13 ↗</a>
+          </div>
+          <div class="gh-scroll">
+            <div class="gh-months" id="gh-months" aria-hidden="true"></div>
+            <div class="gh-grid" id="gh-grid" role="img" aria-label="GitHub contribution graph for the last year"></div>
+          </div>
+          <div class="gh-legend" aria-hidden="true">Less <i class="l0"></i><i class="l1"></i><i class="l2"></i><i class="l3"></i><i class="l4"></i> More</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="section" id="contact">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <span class="eyebrow">Contact</span>
+          <h2>Get in touch</h2>
+          <p>Email is the quickest way to reach me. You can also use the form.</p>
+        </div>
+        <div class="contact-grid">
+          <dl class="contact-list reveal">
+            <div><dt>Email</dt><dd><a href="mailto:samrudhgrao@gmail.com">samrudhgrao@gmail.com</a></dd></div>
+            <div><dt>Phone</dt><dd><a href="tel:+919986359969">+91 99863 59969</a></dd></div>
+            <div><dt>LinkedIn</dt><dd><a href="https://www.linkedin.com/in/samrudh-rao-589159257/" target="_blank" rel="noopener">samrudh-rao-589159257</a></dd></div>
+            <div><dt>GitHub</dt><dd><a href="https://github.com/samrudhrao13" target="_blank" rel="noopener">samrudhrao13</a></dd></div>
+            <div><dt>Location</dt><dd>Bengaluru, Karnataka, India</dd></div>
+          </dl>
+
+          <div class="reveal">
+            <div class="fs-success" data-fs-success></div>
+            <div class="fs-error" data-fs-error></div>
+            <form class="contact-form" id="contact-form">
+              <input type="text" name="_gotcha" class="hp-field" tabindex="-1" autocomplete="off" aria-hidden="true" />
+              <div class="form-group">
+                <label for="cf-name">Name</label>
+                <input id="cf-name" type="text" name="name" autocomplete="name" data-fs-field required />
+                <span class="field-error" data-fs-error="name"></span>
+              </div>
+              <div class="form-group">
+                <label for="cf-email">Email</label>
+                <input id="cf-email" type="email" name="email" autocomplete="email" data-fs-field required />
+                <span class="field-error" data-fs-error="email"></span>
+              </div>
+              <div class="form-group">
+                <label for="cf-message">Message</label>
+                <textarea id="cf-message" rows="5" name="message" data-fs-field required></textarea>
+                <span class="field-error" data-fs-error="message"></span>
+              </div>
+              <button type="submit" class="btn btn-primary" data-fs-submit-btn>Send message</button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <span>© 2026 Samrudh G Rao · Updated December 2026</span>
+      <nav aria-label="Footer">
+        <a href="mailto:samrudhgrao@gmail.com">Email</a>
+        <a href="https://www.linkedin.com/in/samrudh-rao-589159257/" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="https://github.com/samrudhrao13" target="_blank" rel="noopener">GitHub</a>
+        <a href="assets/Samrudh_G_Rao_Resume.pdf" target="_blank" rel="noopener">Resume</a>
+      </nav>
     </div>
   </footer>
 
