@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://samrudhrao13.github.io/Samrudh-Portfolio/sitemap.xml
