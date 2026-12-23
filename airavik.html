@@ -2,65 +2,76 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8" />
+  <meta name="theme-color" content="#FBFAF7" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <link rel="icon" href="assets/airavik-mark.png" />
-  <title>Airavik | Case Study - Samrudh G Rao</title>
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+  <title>Airavik | Samrudh G Rao</title>
   <meta name="description" content="Airavik: multi-tenant practice management platform for CA and audit firms. Case study by Samrudh G Rao." />
+  <link rel="canonical" href="https://samrudhrao13.github.io/Samrudh-Portfolio/airavik.html" />
+  <meta property="og:type" content="article" />
+  <meta property="og:title" content="Airavik | Samrudh G Rao" />
+  <meta property="og:description" content="Airavik: multi-tenant practice management platform for CA and audit firms. Case study by Samrudh G Rao." />
+  <meta property="og:url" content="https://samrudhrao13.github.io/Samrudh-Portfolio/airavik.html" />
+  <meta property="og:image" content="https://samrudhrao13.github.io/Samrudh-Portfolio/assets/og-image.png" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="style.css" />
   <link rel="stylesheet" href="case-study.css" />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
 </head>
 <body>
+  <a class="skip-link" href="#content">Skip to content</a>
 
-  <nav class="navbar scrolled">
-    <a href="index.html" class="nav-logo">SGR</a>
-    <ul class="nav-links">
-      <li><a href="index.html#home">Home</a></li>
-      <li><a href="index.html#experience">Experience</a></li>
-      <li><a href="index.html#projects">Projects</a></li>
-      <li><a href="index.html#contact">Contact</a></li>
-    </ul>
-    <div class="nav-social">
-      <a href="https://github.com/samrudhrao13" target="_blank" rel="noopener"><i class="fab fa-github"></i></a>
-      <a href="https://www.linkedin.com/in/samrudh-rao-589159257/" target="_blank" rel="noopener"><i class="fab fa-linkedin"></i></a>
+  <header class="site-header">
+    <div class="wrap bar">
+      <a href="index.html" class="brand">Samrudh G Rao</a>
+      <nav aria-label="Main">
+        <ul class="nav-links" id="nav-links">
+          <li><a href="index.html#about">About</a></li>
+          <li><a href="index.html#experience">Experience</a></li>
+          <li><a href="index.html#work">Work</a></li>
+          <li><a href="index.html#contact">Contact</a></li>
+        </ul>
+      </nav>
+      <a href="assets/Samrudh_G_Rao_Resume.pdf" class="btn btn-outline btn-small" target="_blank" rel="noopener">Resume</a>
+      <button class="menu-btn" id="hamburger" aria-controls="nav-links" aria-expanded="false">Menu</button>
     </div>
-    <button class="hamburger" id="hamburger" aria-label="Menu"><i class="fas fa-bars"></i></button>
-  </nav>
+  </header>
 
-  <header class="cs-hero">
-    <div class="cs-wrap cs-hero-inner">
-      <img src="assets/airavik-mark.png" alt="Airavik logo" class="cs-logo logo-tile" />
-      <div>
-      <a href="index.html#projects" class="cs-back"><i class="fas fa-arrow-left"></i> Back to projects</a>
-      <div class="cs-eyebrow">Portfolio case study - Multi-tenant SaaS</div>
-      <h1>Airavik</h1>
-      <p>A practice management platform for chartered accountancy and audit firms: clients, statutory compliance workflows, HR/payroll and firm-wide reporting in one system, replacing spreadsheets and email threads with a structured, auditable workflow.</p>
-      <div class="cs-chips">
-        <span>airavik.web.app</span><span>React 18 - Vite</span><span>Node.js - Express</span><span>Firestore</span><span>Cloud Run</span><span>Live in production</span>
+  <header class="cs-hero" id="content">
+    <div class="cs-wrap">
+      <a href="index.html#work" class="cs-back">← All work</a>
+      <div class="cs-title">
+        <img src="assets/airavik-mark.png" alt="Airavik logo" class="cs-logo" />
+        <div><span class="eyebrow">Case study</span><h1>Airavik</h1></div>
       </div>
-      </div>
+      <p class="cs-summary">Practice management for chartered accountancy and audit firms. It tracks GST, TDS and PT filings stage by stage, with reminders and calculations, and is used by 5+ firms on subscription.</p>
+      <dl class="cs-meta">
+        <div><dt>Role</dt><dd>Developer</dd></div>
+        <div><dt>Status</dt><dd>In production</dd></div>
+        <div><dt>Customers</dt><dd>5+ CA firms</dd></div>
+        <div><dt>Live</dt><dd><a href="https://airavik.web.app" target="_blank" rel="noopener">airavik.web.app ↗</a></dd></div>
+      </dl>
     </div>
   </header>
 
   <section class="cs-sec">
     <div class="cs-wrap">
-      <h2><small>01</small>Overview</h2>
+      <h2>Overview</h2>
       <div class="cs-overview">
         <div>
-          <p>A full-stack, multi-tenant SaaS platform built for chartered accountancy and audit firms to manage clients, statutory compliance workflows, HR/payroll and firm-wide reporting from one system.</p>
-          <p class="muted">It replaces spreadsheets and email threads with a structured workflow, backed by an immutable audit log and role-based access with granular per-module permissions.</p>
-          <a href="https://airavik.web.app" target="_blank" rel="noopener" class="btn btn-primary cs-cta">Visit airavik.web.app <i class="fas fa-arrow-up-right-from-square"></i></a>
+          <h3>The problem</h3>
+          <p>CA and audit firms often track client filings in spreadsheets and email threads, which makes deadlines easy to miss and the work hard to audit. Airavik brings clients, compliance work, HR and reporting into one system.</p>
+          <h3>What I built</h3>
+          <p>I developed it as a SARN product. It tracks GST, TDS and PT filings stage by stage with reminders and calculations, matches GSTR-2B against purchase registers, pulls data from documents with AI and logs every change. HR, payroll, leave and reimbursements are built in.</p>
         </div>
         <div>
-          <div class="cs-logo-tile"><img src="assets/airavik-logo-full.png" alt="Airavik full logo" /></div>
           <dl class="cs-facts">
-            <div><dt>Role</dt><dd>Developer</dd></div>
-            <div><dt>Status</dt><dd>Live in production</dd></div>
+            <div><dt>Customers</dt><dd>5+ firms on subscription</dd></div>
             <div><dt>Tenancy</dt><dd>Multi-tenant</dd></div>
-            <div><dt>User roles</dt><dd>3 (Platform / Company Admin / User)</dd></div>
-            <div><dt>Backend region</dt><dd>Cloud Run, asia-south1</dd></div>
-            <div><dt>Live at</dt><dd><a href="https://airavik.web.app" target="_blank" rel="noopener">airavik.web.app</a></dd></div>
+            <div><dt>User roles</dt><dd>Platform admin, company admin, user</dd></div>
+            <div><dt>Hosting</dt><dd>Google Cloud Run, asia-south1</dd></div>
           </dl>
         </div>
       </div>
@@ -69,7 +80,7 @@
 
   <section class="cs-sec">
     <div class="cs-wrap">
-      <h2><small>02</small>Technical stack</h2>
+      <h2>Technical stack</h2>
       <div class="cs-grid c3">
         <div class="cs-card">
           <h3 class="stack-h">Frontend</h3>
@@ -101,38 +112,137 @@
 
   <section class="cs-sec">
     <div class="cs-wrap">
-      <h2><small>03</small>API &amp; service integrations</h2>
+      <h2>API &amp; service integrations</h2>
       <div class="cs-int">
-        <div><span class="ic ic-wide">AUTH</span><div><h3>Firebase Authentication</h3><p>Token-based auth with no server sessions.</p></div></div>
-        <div><span class="ic ic-wide">DRIVE</span><div><h3>Google Drive API</h3><p>Per-client document storage, upload/download and in-app file preview.</p></div></div>
-        <div><span class="ic ic-wide">FIRESTORE</span><div><h3>Google Cloud Firestore</h3><p>Real-time multi-tenant data layer.</p></div></div>
-        <div><span class="ic ic-wide">SMTP</span><div><h3>Gmail SMTP (Nodemailer)</h3><p>Automated compliance emails with an organisation-configurable sender and a fallback secondary account.</p></div></div>
-        <div><span class="ic ic-wide">CRON</span><div><h3>node-cron</h3><p>Scheduled automated document-request emails with a reminder cadence.</p></div></div>
-        <div><span class="ic ic-wide">EXPORT</span><div><h3>pdfkit, SheetJS, exceljs</h3><p>Generated PDF challans, Excel reconciliation reports and data exports.</p></div></div>
-        <div><span class="ic ic-wide">RUN</span><div><h3>Google Cloud Run</h3><p>Containerized backend deployment.</p></div></div>
+        <div><span class="int-logo"><img src="assets/logos/firebase.png" alt="" width="28" height="28" /></span><div><h3>Firebase Authentication</h3><p>Token-based auth with no server sessions.</p></div></div>
+        <div><span class="int-logo"><img src="assets/logos/googledrive.svg" alt="" width="28" height="28" /></span><div><h3>Google Drive API</h3><p>Per-client document storage, upload/download and in-app file preview.</p></div></div>
+        <div><span class="int-logo"><img src="assets/logos/firebase.png" alt="" width="28" height="28" /></span><div><h3>Google Cloud Firestore</h3><p>Real-time multi-tenant data layer.</p></div></div>
+        <div><span class="int-logo"><img src="assets/logos/gmail.svg" alt="" width="28" height="28" /></span><div><h3>Gmail SMTP (Nodemailer)</h3><p>Automated compliance emails with an organisation-configurable sender and a fallback secondary account.</p></div></div>
+        <div><span class="int-logo"><img src="assets/logos/nodejs.svg" alt="" width="28" height="28" /></span><div><h3>node-cron</h3><p>Scheduled automated document-request emails with a reminder cadence.</p></div></div>
+        <div><span class="int-logo line"><svg
+ 
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z" /><path d="M14 2v4a2 2 0 0 0 2 2h4" /><path d="M8 13h2" /><path d="M14 13h2" /><path d="M8 17h2" /><path d="M14 17h2" /></svg></span><div><h3>pdfkit, SheetJS, exceljs</h3><p>Generated PDF challans, Excel reconciliation reports and data exports.</p></div></div>
+        <div><span class="int-logo"><img src="assets/logos/googlecloud.svg" alt="" width="28" height="28" /></span><div><h3>Google Cloud Run</h3><p>Containerized backend deployment.</p></div></div>
       </div>
     </div>
   </section>
 
   <section class="cs-sec">
     <div class="cs-wrap">
-      <h2><small>04</small>Key features built</h2>
+      <h2>Key features built</h2>
       <div class="cs-grid c3">
-        <div class="cs-card"><div class="cs-kicker">Compliance</div><h3>Workflow engine</h3><p>GST, TDS and PT filing tracked through a shared progress-stage pipeline (document checklist, calculation, payment, filing, fee received), generalized across all workflow types.</p></div>
-        <div class="cs-card"><div class="cs-kicker">GST</div><h3>GST reconciliation</h3><p>Parses GSTR-2B and purchase-register Excel workbooks, cross-matches invoices and generates Excel/PDF reconciliation reports.</p></div>
-        <div class="cs-card"><div class="cs-kicker">Clients</div><h3>Client management</h3><p>Statutory registration tracking (GST, PT, ESI, PF, labour license, shops &amp; establishment) with validity-date monitoring.</p></div>
-        <div class="cs-card"><div class="cs-kicker">HR &amp; payroll</div><h3>HR &amp; payroll suite</h3><p>Employee profiles, leave management, itemized reimbursements with multi-bill uploads, geofenced self check-in attendance, payslips and Form 22 muster roll.</p></div>
-        <div class="cs-card"><div class="cs-kicker">Attendance</div><h3>Single day-mark calendar</h3><p>A month-view calendar resolves holidays, weekly-offs, approved leave and attendance into one day-mark engine shared across payroll and reporting, so no two views can disagree.</p></div>
-        <div class="cs-card"><div class="cs-kicker">Audit</div><h3>Immutable audit log</h3><p>Append-only and SHA-256 hash-chained for tamper detection, with full-text search/filtering and CSV/XLSX/PDF/JSON export.</p></div>
-        <div class="cs-card"><div class="cs-kicker">Reporting</div><h3>Reports &amp; analytics</h3><p>Firm-wide compliance status, assignee workload breakdowns and visual charts.</p></div>
-        <div class="cs-card"><div class="cs-kicker">Access</div><h3>Role-based access control</h3><p>Granular permission flags per module (HR access, reimbursement approval, attendance approval) layered on top of organisation-scoped roles.</p></div>
+        <div class="cs-card"><span class="feat-ic"><svg
+ 
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+><rect width="8" height="8" x="3" y="3" rx="2" /><path d="M7 11v4a2 2 0 0 0 2 2h4" /><rect width="8" height="8" x="13" y="13" rx="2" /></svg></span><div class="cs-kicker">Compliance</div><h3>Workflow engine</h3><p>GST, TDS and PT filing tracked through a shared progress-stage pipeline (document checklist, calculation, payment, filing, fee received), generalized across all workflow types.</p></div>
+        <div class="cs-card"><span class="feat-ic"><svg
+ 
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+><path d="M8 3 4 7l4 4" /><path d="M4 7h16" /><path d="m16 21 4-4-4-4" /><path d="M20 17H4" /></svg></span><div class="cs-kicker">GST</div><h3>GST reconciliation</h3><p>Parses GSTR-2B and purchase-register Excel workbooks, cross-matches invoices and generates Excel/PDF reconciliation reports.</p></div>
+        <div class="cs-card"><span class="feat-ic"><svg
+ 
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+><path d="M16 20V4a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16" /><rect width="20" height="14" x="2" y="6" rx="2" /></svg></span><div class="cs-kicker">Clients</div><h3>Client management</h3><p>Statutory registration tracking (GST, PT, ESI, PF, labour license, shops &amp; establishment) with validity-date monitoring.</p></div>
+        <div class="cs-card"><span class="feat-ic"><svg
+ 
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+><path d="M19 7V4a1 1 0 0 0-1-1H5a2 2 0 0 0 0 4h15a1 1 0 0 1 1 1v4h-3a2 2 0 0 0 0 4h3a1 1 0 0 0 1-1v-2a1 1 0 0 0-1-1" /><path d="M3 5v14a2 2 0 0 0 2 2h15a1 1 0 0 0 1-1v-4" /></svg></span><div class="cs-kicker">HR &amp; payroll</div><h3>HR &amp; payroll suite</h3><p>Employee profiles, leave management, itemized reimbursements with multi-bill uploads, geofenced self check-in attendance, payslips and Form 22 muster roll.</p></div>
+        <div class="cs-card"><span class="feat-ic"><svg
+ 
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+><path d="M8 2v4" /><path d="M16 2v4" /><rect width="18" height="18" x="3" y="4" rx="2" /><path d="M3 10h18" /><path d="M8 14h.01" /><path d="M12 14h.01" /><path d="M16 14h.01" /><path d="M8 18h.01" /><path d="M12 18h.01" /><path d="M16 18h.01" /></svg></span><div class="cs-kicker">Attendance</div><h3>Single day-mark calendar</h3><p>A month-view calendar resolves holidays, weekly-offs, approved leave and attendance into one day-mark engine shared across payroll and reporting, so no two views can disagree.</p></div>
+        <div class="cs-card"><span class="feat-ic"><svg
+ 
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z" /><path d="m9 12 2 2 4-4" /></svg></span><div class="cs-kicker">Audit</div><h3>Immutable audit log</h3><p>Append-only and SHA-256 hash-chained for tamper detection, with full-text search/filtering and CSV/XLSX/PDF/JSON export.</p></div>
+        <div class="cs-card"><span class="feat-ic"><svg
+ 
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+><path d="M21 12c.552 0 1.005-.449.95-.998a10 10 0 0 0-8.953-8.951c-.55-.055-.998.398-.998.95v8a1 1 0 0 0 1 1z" /><path d="M21.21 15.89A10 10 0 1 1 8 2.83" /></svg></span><div class="cs-kicker">Reporting</div><h3>Reports &amp; analytics</h3><p>Firm-wide compliance status, assignee workload breakdowns and visual charts.</p></div>
+        <div class="cs-card"><span class="feat-ic"><svg
+ 
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+><path d="M2.586 17.414A2 2 0 0 0 2 18.828V21a1 1 0 0 0 1 1h3a1 1 0 0 0 1-1v-1a1 1 0 0 1 1-1h1a1 1 0 0 0 1-1v-1a1 1 0 0 1 1-1h.172a2 2 0 0 0 1.414-.586l.814-.814a6.5 6.5 0 1 0-4-4z" /><circle cx="16.5" cy="7.5" r=".5" fill="currentColor" /></svg></span><div class="cs-kicker">Access</div><h3>Role-based access control</h3><p>Granular permission flags per module (HR access, reimbursement approval, attendance approval) layered on top of organisation-scoped roles.</p></div>
       </div>
     </div>
   </section>
 
   <section class="cs-sec" id="shots">
     <div class="cs-wrap">
-      <h2><small>05</small>Product screens</h2>
+      <h2>Product screens</h2>
       <p class="cs-shots-note">Screens from the live product, shown with demo data. Click a screen to enlarge it.</p>
       <div class="slider" aria-roledescription="carousel" aria-label="Product screens">
         <div class="slides">
@@ -176,14 +286,38 @@
     </div>
   </section>
 
-  <footer class="cs-sec" style="border:0;text-align:center;color:var(--text-muted);font-size:0.85rem">
-    <a href="index.html#projects" class="btn btn-primary">&larr; Back to portfolio</a>
+  <section class="cs-next-sec">
+    <div class="cs-wrap">
+      <a href="sarn-platform.html" class="cs-next"><span class="eyebrow">Next project</span><span class="cs-next-title">SARN Operations Platform →</span></a>
+    </div>
+  </section>
+
+  <section class="cs-end">
+    <div class="cs-wrap">
+      <p>Want to talk about this project?</p>
+      <div class="hero-actions" style="margin-top:0">
+        <a href="index.html#work" class="btn btn-outline">All work</a>
+        <a href="mailto:samrudhgrao@gmail.com" class="btn btn-primary">Email me</a>
+      </div>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <span>© 2026 Samrudh G Rao · Updated December 2026</span>
+      <nav aria-label="Footer">
+        <a href="mailto:samrudhgrao@gmail.com">Email</a>
+        <a href="https://www.linkedin.com/in/samrudh-rao-589159257/" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="https://github.com/samrudhrao13" target="_blank" rel="noopener">GitHub</a>
+        <a href="assets/Samrudh_G_Rao_Resume.pdf" target="_blank" rel="noopener">Resume</a>
+      </nav>
+    </div>
   </footer>
 
   <script>
     (function () {
       var hb = document.getElementById('hamburger'), nl = document.querySelector('.nav-links');
-      if (hb && nl) hb.addEventListener('click', function () { nl.classList.toggle('open'); });
+      if (hb && nl) hb.addEventListener('click', function () { hb.setAttribute('aria-expanded', String(nl.classList.toggle('open'))); });
 
       var slider = document.querySelector('.slider');
       var slides = [].slice.call(document.querySelectorAll('.slide'));
